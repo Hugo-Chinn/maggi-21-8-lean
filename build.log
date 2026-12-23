@@ -1,0 +1,353 @@
+Lean (version 4.19.0, arm64-apple-darwin23.6.0, commit 6caaee842e94, Release)
+Checking Maggi.lean
+Checking Maggi/Polar.lean
+Checking Maggi/Balls.lean
+Checking Maggi/Perimeter.lean
+Checking Maggi/Excess.lean
+Checking Maggi/Iteration.lean
+Checking Maggi/Upper.lean
+Checking Maggi/Density.lean
+Checking Maggi/Local.lean
+Checking Maggi/Frame.lean
+Checking Maggi/Theorem.lean
+Checking Maggi/Slab.lean
+Checking Maggi/Projection.lean
+Checking Maggi/Zoom.lean
+Checking Maggi/Graph.lean
+Checking Maggi/Identify.lean
+Checking Maggi/Kernel.lean
+Checking Maggi/Orient.lean
+Checking Maggi/Mean.lean
+Checking Maggi/Radial.lean
+Checking Maggi/Balance.lean
+Checking Maggi/Transfer.lean
+Checking Maggi/Waterdrop.lean
+Checking Maggi/TestField.lean
+Checking Maggi/Variation.lean
+Checking Maggi/Flow.lean
+Checking Maggi/Seed.lean
+Checking Maggi/Reduction.lean
+Checking Maggi/Halfspace.lean
+Checking Maggi/Phases.lean
+Checking Maggi/Pairs.lean
+Checking Maggi/Blowup.lean
+Checking Maggi/Sweep.lean
+Checking Maggi/Translate.lean
+Checking Maggi/Glue.lean
+Checking Maggi/Strip.lean
+Checking Maggi/Plane.lean
+Checking Maggi/Calibration.lean
+Checking Maggi/Multiplicity.lean
+Checking Maggi/Count.lean
+Checking Maggi/Isoperimetry.lean
+Checking Maggi/Foundation.lean
+Checking Maggi/SliceFrame.lean
+Checking Maggi/SliceFTC.lean
+Checking Maggi/SliceMeasure.lean
+Checking Maggi/FlatBV.lean
+Checking Maggi/Jacobi.lean
+Checking Maggi/AreaPath.lean
+Checking Maggi/Deform.lean
+Checking Maggi/WeakDiv.lean
+Checking Maggi/WeakGreen.lean
+Checking Maggi/Piola.lean
+Checking Maggi/Push.lean
+Checking Maggi/ImageBV.lean
+Checking Maggi/Reynolds.lean
+Checking Maggi/TestVolume.lean
+Checking Maggi/DualVolume.lean
+Checking Maggi/FlowCost.lean
+Checking Maggi/FromGlue.lean
+Checking Maggi/Dominate.lean
+Checking Maggi/ScalarMass.lean
+Checking Maggi/LocalDual.lean
+Checking Maggi/LocalPolar.lean
+Checking Maggi/BVTest.lean
+Checking Maggi/Repair.lean
+Checking Maggi/MollLip.lean
+Checking Maggi/Level.lean
+Checking Maggi/SelectLevel.lean
+Checking Maggi/LayerCost.lean
+Checking Maggi/WeightedBV.lean
+Checking Maggi/SourceBound.lean
+Checking Maggi/PatchBound.lean
+Checking Maggi/PatchLimit.lean
+Checking Maggi/ChoosePatch.lean
+Checking Maggi/Gluing.lean
+Checking Maggi/Theorem218.lean
+Checking Maggi/SupPerimeter.lean
+Checking Maggi/LocalAgreement.lean
+Checking Maggi/GlobalChart.lean
+Checking Maggi/Global218.lean
+Checking Audit.lean
+'Maggi.forcing_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Maggi.energy_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Maggi.tilt_of_two_cases' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Maggi.iterate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Maggi.limit_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Maggi.scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Maggi.Patch.normal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Maggi.Patch.regular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Maggi.reduced_open' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Maggi.null_of_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Maggi.graph_of_cones' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Maggi.regularity_of_inputs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Maggi.Polar.ball_limits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Maggi.Polar.reduced_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Maggi.Polar.concentrated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Maggi.Polar.square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Maggi.Polar.deviation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Maggi.Polar.initial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Maggi.Polar.compare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Maggi.Polar.singular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Maggi.Minimizer.inf_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Maggi.Minimizer.defect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Maggi.Minimizer.boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Maggi.Represents.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Maggi.noncollapse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Maggi.Cuts.phases' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Maggi.Cuts.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Maggi.choose_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Maggi.Improvement.decay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Maggi.Decay.tilt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Maggi.Decay.patch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Maggi.Minimizer.build_patch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Maggi.Minimizer.normals' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Maggi.Minimizer.relatively_open' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Maggi.Minimizer.singular_null' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Maggi.Frame.separation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Maggi.Frame.slope_lip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Maggi.Frame.remainder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Maggi.chart_of_normals' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Maggi.Minimizer.conditional_21_8' depends on axioms: [propext, Classical.choice, Quot.sound]
+Maggi.Minimizer.conditional_21_8.{u_1} {E : Type u_1} [NormedAddCommGroup E] [InnerProductSpace ℝ E]
+  [FiniteDimensional ℝ E] [MeasurableSpace E] [BorelSpace E] {μ dx : MeasureTheory.Measure E} [dx.IsAddHaarMeasure]
+  [MeasureTheory.IsLocallyFiniteMeasure μ] [μ.OuterRegular] {ν : E → E} {m : ℕ} {Λ r₀ : ℝ} {A F : Set E}
+  (h : Maggi.Minimizer dx A F μ ν Λ r₀) (dim : Module.finrank ℝ E = m + 1) (hm : 0 < m) (c : Maggi.Cuts dx A F μ m)
+  (imp : Maggi.Improvement μ ν m Λ (A ∩ frontier F))
+  (sheet : Maggi.Sheets (A ∩ frontier F) (Maggi.normal μ ν) (Maggi.reducedBoundary μ ν) (EuclideanSpace ℝ (Fin m))) :
+  A ∩ Maggi.reducedBoundary μ ν ⊆ A ∩ frontier F ∧
+    (∀ (γ : ℝ),
+        0 < γ →
+          γ < 1 / 2 →
+            ∀ (x : ↑(A ∩ frontier F)),
+              ↑x ∈ Maggi.reducedBoundary μ ν →
+                Maggi.AdaptedGraph x (Maggi.normal μ ν ↑x) γ (EuclideanSpace ℝ (Fin m))) ∧
+      IsOpen {x | ↑x ∈ Maggi.reducedBoundary μ ν} ∧
+        (MeasureTheory.Measure.hausdorffMeasure ↑m) ((A ∩ frontier F) \ Maggi.reducedBoundary μ ν) = 0
+'Maggi.Water.Slab.compare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Maggi.Water.coordinates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Maggi.Water.Slab.cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Maggi.Water.Step.track' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Maggi.Water.Track.pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Maggi.Water.Track.tangent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Maggi.Water.graph_of_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Maggi.Water.field_of_tracks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Maggi.Water.Field.bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Maggi.Water.Field.graph' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Maggi.Water.Field.reduced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Maggi.Water.patch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Maggi.Water.kernel_estimate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Maggi.Water.moments' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Maggi.Water.Slab.orient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Maggi.Water.Means.cancel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Maggi.Water.Means.linear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Maggi.Water.improve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Maggi.Water.raw_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Maggi.Water.mean_of_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Maggi.Water.balance_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Maggi.Water.Balance.mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Maggi.Water.Balance.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Maggi.Water.Balance.means' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Maggi.Water.Estimates.density' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Maggi.Water.Estimates.singular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Maggi.Water.Estimates.step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Maggi.Water.conditional_21_8' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Maggi.Water.probe_c1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Maggi.Water.probe_div' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Maggi.Water.balance_of_variation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Maggi.Water.local_change' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Maggi.Water.first_variation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Maggi.Water.scale_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Maggi.Water.weighted_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Maggi.Water.seed_of_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Maggi.Water.MassBounds.density_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Maggi.Water.MassBounds.estimates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Maggi.Water.from_transport' depends on axioms: [propext, Classical.choice, Quot.sound]
+Maggi.Water.from_transport.{u_1} {E : Type u_1} [NormedAddCommGroup E] [InnerProductSpace ℝ E] [FiniteDimensional ℝ E]
+  [MeasurableSpace E] [BorelSpace E] {μ dx : MeasureTheory.Measure E} [MeasureTheory.IsLocallyFiniteMeasure μ]
+  [MeasureTheory.IsLocallyFiniteMeasure dx] {ν : E → E} {m : ℕ} {Λ r₀ : ℝ} {A F : Set E} [μ.OuterRegular]
+  (h : Maggi.Minimizer dx A F μ ν Λ r₀) (dim : Module.finrank ℝ E = m + 1) (tr : Maggi.Water.Transport dx A F μ ν)
+  (law : Maggi.Water.TangentLaw μ ν A F) (bounds : Maggi.Water.MassBounds μ A F Λ m) :
+  A ∩ Maggi.reducedBoundary μ ν ⊆ A ∩ frontier F ∧
+    (∀ (γ : ℝ),
+        0 < γ →
+          γ < 1 / 2 →
+            ∀ (x : ↑(A ∩ frontier F)),
+              ↑x ∈ Maggi.reducedBoundary μ ν →
+                Maggi.AdaptedGraph x (Maggi.normal μ ν ↑x) γ (EuclideanSpace ℝ (Fin m))) ∧
+      IsOpen {x | ↑x ∈ Maggi.reducedBoundary μ ν} ∧
+        (MeasureTheory.Measure.hausdorffMeasure ↑m) ((A ∩ frontier F) \ Maggi.reducedBoundary μ ν) = 0
+'Maggi.Cuts.phase_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Maggi.Water.half_slab' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Maggi.Water.half_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Maggi.Water.half_chart' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Maggi.Water.closure_volume' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Maggi.Water.pairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Maggi.Water.wrong_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Maggi.Water.tangent_of_translate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Maggi.Water.compact_cutoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Maggi.Water.sweep_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Maggi.Water.sweep_flux' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Maggi.Water.sweep_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Maggi.Water.translate_inside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Maggi.Water.translate_of_gauss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Maggi.Water.tangent_of_cuts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Maggi.Water.Glue.compare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Maggi.Water.Glue.cuts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Maggi.Water.pack_strip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Maggi.Water.strip_volume' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Maggi.Water.profile_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Maggi.Water.recenter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Maggi.Water.calibrate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Maggi.Water.Glue.flat_compare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Maggi.Water.single' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Maggi.Water.count_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Maggi.Water.shift_estimate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Maggi.Water.room' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Maggi.Water.count_phase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Maggi.Water.phase_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Maggi.Water.iso_of_gauss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Maggi.Water.cut_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Maggi.Water.bounds_of_glue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Maggi.Water.from_bv' depends on axioms: [propext, Classical.choice, Quot.sound]
+Maggi.Water.from_bv.{u_1} {E : Type u_1} [NormedAddCommGroup E] [InnerProductSpace ℝ E] [FiniteDimensional ℝ E]
+  [MeasurableSpace E] [BorelSpace E] {μ dx : MeasureTheory.Measure E} [MeasureTheory.IsLocallyFiniteMeasure μ]
+  [dx.IsAddHaarMeasure] [Nontrivial E] {ν : E → E} {m : ℕ} {Λ r₀ : ℝ} {A F : Set E} [μ.OuterRegular]
+  (h : Maggi.Minimizer dx A F μ ν Λ r₀) (dim : Module.finrank ℝ E = m + 1) (hm : 0 < m)
+  (tr : Maggi.Water.Transport dx A F μ ν) (gl : Maggi.Water.Glue dx A) (p : Maggi.Water.Planes dx A m) :
+  A ∩ Maggi.reducedBoundary μ ν ⊆ A ∩ frontier F ∧
+    (∀ (γ : ℝ),
+        0 < γ →
+          γ < 1 / 2 →
+            ∀ (x : ↑(A ∩ frontier F)),
+              ↑x ∈ Maggi.reducedBoundary μ ν →
+                Maggi.AdaptedGraph x (Maggi.normal μ ν ↑x) γ (EuclideanSpace ℝ (Fin m))) ∧
+      IsOpen {x | ↑x ∈ Maggi.reducedBoundary μ ν} ∧
+        (MeasureTheory.Measure.hausdorffMeasure ↑m) ((A ∩ frontier F) \ Maggi.reducedBoundary μ ν) = 0
+'Maggi.Water.split_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Maggi.Water.Split.product_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Maggi.Water.product_flux' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Maggi.Water.Split.scalar_flux' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Maggi.Water.Split.green' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Maggi.Water.Split.area_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Maggi.Water.weight_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Maggi.Water.planes_of_haar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Maggi.Water.jacobi_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Maggi.Water.surface_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Maggi.Water.area_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Maggi.Water.motion_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Maggi.Water.Motion.back' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Maggi.Water.WeakDiv.mollify' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Maggi.Water.weak_green' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Maggi.Water.Motion.piola' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Maggi.Water.Motion.flux' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Maggi.Water.total_polar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Maggi.Water.Motion.represented' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Maggi.Water.jacobi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Maggi.Water.Motion.sample_diff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Maggi.Water.Motion.test_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Maggi.Water.variation_of_tests' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Maggi.Water.volume_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Maggi.Water.transport_of_green' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Maggi.Water.from_glue' depends on axioms: [propext, Classical.choice, Quot.sound]
+Maggi.Water.from_glue.{u_1} {E : Type u_1} [NormedAddCommGroup E] [InnerProductSpace ℝ E] [FiniteDimensional ℝ E]
+  [MeasurableSpace E] [BorelSpace E] {μ dx : MeasureTheory.Measure E} [MeasureTheory.IsLocallyFiniteMeasure μ]
+  [dx.IsAddHaarMeasure] [Nontrivial E] {ν : E → E} {m : ℕ} {Λ r₀ : ℝ} {A F : Set E} [μ.OuterRegular]
+  (h : Maggi.Minimizer dx A F μ ν Λ r₀) (dim : Module.finrank ℝ E = m + 1) (hm : 0 < m) (gl : Maggi.Water.Glue dx A) :
+  A ∩ Maggi.reducedBoundary μ ν ⊆ A ∩ frontier F ∧
+    (∀ (γ : ℝ),
+        0 < γ →
+          γ < 1 / 2 →
+            ∀ (x : ↑(A ∩ frontier F)),
+              ↑x ∈ Maggi.reducedBoundary μ ν →
+                Maggi.AdaptedGraph x (Maggi.normal μ ν ↑x) γ (EuclideanSpace ℝ (Fin m))) ∧
+      IsOpen {x | ↑x ∈ Maggi.reducedBoundary μ ν} ∧
+        (MeasureTheory.Measure.hausdorffMeasure ↑m) ((A ∩ frontier F) \ Maggi.reducedBoundary μ ν) = 0
+'Maggi.Water.dominated_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Maggi.Water.scalar_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Maggi.Water.norm_l1_l2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Maggi.Water.hilbert_flux' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Maggi.Water.local_polar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Maggi.Water.repair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Maggi.Water.outside_lip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Maggi.Water.moll_lip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Maggi.Water.transition_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Maggi.Water.transition_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Maggi.Water.rate_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Maggi.Water.value_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Maggi.Water.select_level' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Maggi.Water.expense_average' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Maggi.Water.weighted_green' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Maggi.Water.blend_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Maggi.Water.symm_source' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Maggi.Water.mixed_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Maggi.Water.mixed_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Maggi.Water.choose_patch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Maggi.Water.glue_of_haar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Maggi.Water.theorem21_8' depends on axioms: [propext, Classical.choice, Quot.sound]
+Maggi.Water.theorem21_8.{u_1} {E : Type u_1} [NormedAddCommGroup E] [InnerProductSpace ℝ E] [FiniteDimensional ℝ E]
+  [MeasurableSpace E] [BorelSpace E] {μ dx : MeasureTheory.Measure E} [MeasureTheory.IsLocallyFiniteMeasure μ]
+  [dx.IsAddHaarMeasure] {ν : E → E} {m : ℕ} {Λ r₀ : ℝ} {A F : Set E} (h : Maggi.Minimizer dx A F μ ν Λ r₀)
+  (dim : Module.finrank ℝ E = m + 1) (hm : 0 < m) :
+  A ∩ Maggi.reducedBoundary μ ν ⊆ A ∩ frontier F ∧
+    (∀ (γ : ℝ),
+        0 < γ →
+          γ < 1 / 2 →
+            ∀ (x : ↑(A ∩ frontier F)),
+              ↑x ∈ Maggi.reducedBoundary μ ν →
+                Maggi.AdaptedGraph x (Maggi.normal μ ν ↑x) γ (EuclideanSpace ℝ (Fin m))) ∧
+      IsOpen {x | ↑x ∈ Maggi.reducedBoundary μ ν} ∧
+        (MeasureTheory.Measure.hausdorffMeasure ↑m) ((A ∩ frontier F) \ Maggi.reducedBoundary μ ν) = 0
+'Maggi.Water.supPerimeter_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Maggi.Water.represents_of_sup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Maggi.Water.theorem21_8_sup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Maggi.Water.halfspace_minimizer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Maggi.Water.SupMinimizer.toMinimizer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Maggi.Water.cutoff_flux' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Maggi.Water.open_avg_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Maggi.Water.avg_germ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Maggi.Water.reduced_iff_local' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Maggi.Water.normal_local' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Maggi.Water.local_patch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Maggi.Water.lift_chart' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Maggi.Water.theorem21_8_global' depends on axioms: [propext, Classical.choice, Quot.sound]
+Maggi.Water.theorem21_8_global.{u_1} {E : Type u_1} [NormedAddCommGroup E] [InnerProductSpace ℝ E]
+  [FiniteDimensional ℝ E] [MeasurableSpace E] [BorelSpace E] {dx : MeasureTheory.Measure E} [dx.IsAddHaarMeasure]
+  {F A : Set E} {Λ r₀ : ℝ} {m : ℕ} (h : Maggi.Water.SupMinimizer dx A F Λ r₀) (dim : Module.finrank ℝ E = m + 1)
+  (hm : 0 < m) :
+  A ∩ Maggi.Water.supReduced dx F ⊆ A ∩ frontier F ∧
+    (∀ (γ : ℝ),
+        0 < γ →
+          γ < 1 / 2 →
+            ∀ (x : ↑(A ∩ frontier F)),
+              ↑x ∈ Maggi.Water.supReduced dx F →
+                Maggi.AdaptedGraph x (Maggi.Water.supNormal dx F ↑x) γ (EuclideanSpace ℝ (Fin m))) ∧
+      IsOpen {x | ↑x ∈ Maggi.Water.supReduced dx F} ∧
+        (MeasureTheory.Measure.hausdorffMeasure ↑m) ((A ∩ frontier F) \ Maggi.Water.supReduced dx F) = 0
+'Flat.flat_line' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Atomic.reduced_singleton' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS: all modules and Audit.lean checked with warnings treated as errors
+Checking Maggi/SupExample.lean
+'Maggi.Water.calibrate_sup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Maggi.Water.halfspace_sup' depends on axioms: [propext, Classical.choice, Quot.sound]
+Maggi.Water.halfspace_sup.{u_1} {E : Type u_1} [NormedAddCommGroup E] [InnerProductSpace ℝ E] [FiniteDimensional ℝ E]
+  [MeasurableSpace E] [BorelSpace E] {v : E} (dx : Measure E) [dx.IsAddHaarMeasure] [Nontrivial E] {m : ℕ}
+  (dim : Module.finrank ℝ E = m + 1) (z : E) (hv : ‖v‖ = 1) :
+  Maggi.Water.SupMinimizer dx univ (Maggi.Water.below z v) 0 1 ∧ z ∈ Maggi.Water.supReduced dx (Maggi.Water.below z v)
+PASS: half-space test for supremum perimeter
+Checking tests/Check306.lean
+'Referee.sharp_bound_counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking tests/Dependencies.lean
+-- Maggi.Water.theorem21_8_global: #[propext, Quot.sound, Classical.choice]
+PASS: bound counterexample and dependency inspection

@@ -1,0 +1,635 @@
+-- Maggi.Water.theorem21_8_global: #[propext, Quot.sound, Classical.choice]
+Maggi.Water.Iso.bound	Maggi.Water.Iso.I	Maggi.Water.Iso	Maggi.phaseRadius
+Maggi.Water.Motion.sample	Maggi.Water.flow	Maggi.Water.Motion.J
+Maggi.Water.direction.eq_1	Maggi.Water.direction
+Maggi.Water.MassBounds.estimates._proof_2	Maggi.Water.TangentLaw	Maggi.Minimizer.hr	Maggi.Minimizer.toRepresents	Maggi.Water.first_variation	Maggi.Water.seed_of_mass	Maggi.Minimizer.hΛ	Maggi.reduced	Maggi.Water.MassBounds	Maggi.avg	Maggi.Represents.toPolar	Maggi.Minimizer.openA	Maggi.Water.pos	Maggi.Water.Transport	Maggi.Water.MassBounds.M	Maggi.Water.MassBounds.density_one	Maggi.Water.Slab	Maggi.Minimizer	Maggi.Polar.concentrated	Maggi.Water.mass	Maggi.Water.MassBounds.estimates._proof_1	Maggi.Water.MassBounds.hM	Maggi.Minimizer.boundary	Maggi.Water.Balance	Maggi.Water.MassBounds.plane	Maggi.Water.balance_of_variation	Maggi.Water.MassBounds.hc	Maggi.Water.MassBounds.rough	Maggi.Water.MassBounds.c
+Maggi.Water.TangentLaw	Maggi.avg	Maggi.Water.Slab
+Maggi.Frame.mk	Maggi.Frame.mk	Maggi.Frame
+Maggi.Water.supPerimeter_mono	Maggi.Water.supPerimeter	Maggi.Water.Admissible	Maggi.Water.supPerimeter._proof_1
+Maggi.Water.size_levels	Maggi.Water.levels	Maggi.Water.levels.eq_1
+Maggi.Water.raw	Maggi.Water.cutoff
+Maggi.Water.total_real	Maggi.Water.total	Maggi.Water.total.eq_1
+Maggi.Polar.localL1	Maggi.Polar.integrable	Maggi.Polar
+Maggi.Water.strain._proof_1
+Maggi.Water.shift_estimate	Maggi.avg	Maggi.Represents.toPolar	Maggi.Water.translate_inside	Maggi.Polar.avg_norm	Maggi.Polar.ball_cost	Maggi.cost	Maggi.Represents
+Maggi.Water.recenter	Maggi.Water.weight	Maggi.Water.mass.eq_1	Maggi.Water.pos	Maggi.Water.weight._proof_1	Maggi.Water.profile	Maggi.Water.weight.eq_1	Maggi.Water.pos.eq_1	Maggi.Water.mass	Maggi.Water.profile.eq_1	Maggi.Water.profile_bounds	Maggi.Water.weight_zero
+Maggi.Cuts.iso	Maggi.Cuts.I	Maggi.Cuts	Maggi.phaseRadius
+Maggi.Water.Split.area_mass	Maggi.Water.Split.area_integral	Maggi.Water.Base	Maggi.Water.Split	Maggi.Water.weight	Maggi.Water.mass.eq_1	Maggi.Water.scale	Maggi.Water.pos	Maggi.Water.Split.product_eq	Maggi.Water.weight._proof_1	Maggi.Water.productVol	Maggi.Water.Split.area	Maggi.Water.Split.lift	Maggi.Water.mass	Maggi.Water.Split.e	Maggi.Water.Split.lift_iso	Maggi.Water.weight_zero	Maggi.Water.Split.factor
+Maggi.Water.Motion.speed	Maggi.Water.Motion	Maggi.Water.Motion.e
+Maggi.Water.Split.axis	Maggi.Water.Base	Maggi.Water.Split	Maggi.Water.Split.e
+Maggi.Water.Step.mk	Maggi.Water.Step.mk	Maggi.Water.Slab	Maggi.Water.Step
+Maggi.Water.surfaceMap.eq_1	Maggi.Water.surfaceMap._proof_8	Maggi.Water.surfaceMap._proof_6	Maggi.Water.EndR	Maggi.Water.surfaceMap._proof_4	Maggi.Water.surfaceMap._proof_7	Maggi.Water.surfaceMap._proof_1	Maggi.Water.surfaceMap	Maggi.Water.surfaceMap._proof_5	Maggi.Water.surfaceMap._proof_2	Maggi.Water.surfaceMap._proof_3
+Maggi.Water.Split.area_integral	Maggi.Water.Base	Maggi.Water.Split.area.eq_1	Maggi.Water.Split	Maggi.Water.Split.area._proof_4	Maggi.Water.Split.area	Maggi.Water.Split.area._proof_3	Maggi.Water.Split.lift	Maggi.Water.Split.lift_iso	Maggi.Water.Split.area._proof_2	Maggi.Water.Split.factor
+Maggi.Water.deriv_pos_square
+Maggi.Water.Step.ha1	Maggi.Water.Step.a	Maggi.Water.Step
+Maggi.Polar.integrable	Maggi.Polar.measurable	Maggi.Polar.unit	Maggi.Polar
+Maggi.Minimizer.hr	Maggi.Minimizer
+Maggi.Water.surfaceMap._proof_8
+Maggi.Water.cof_small	Maggi.Water.strain._proof_1	Maggi.Water.surfaceMap.eq_1	Maggi.Water.surfaceMap._proof_8	Maggi.Water.strain.eq_1	Maggi.Water.surfaceMap._proof_6	Maggi.Water.EndR	Maggi.Water.strain._proof_2	Maggi.Water.cof	Maggi.Water.strain	Maggi.Water.adj_one	Maggi.Water.surfaceMap._proof_4	Maggi.Water.surfaceMap._proof_7	Maggi.Water.det_one	Maggi.Water.surfaceMap._proof_1	Maggi.Water.surfaceMap	Maggi.Water.surface_smooth	Maggi.Water.surfaceMap._proof_5	Maggi.Water.surfaceMap._proof_2	Maggi.Water.strain._proof_3	Maggi.Water.surfaceMap._proof_3
+Maggi.Water.traceOp._proof_4
+Maggi.Water.Balance.variation	Maggi.Water.projected	Maggi.Water.shift	Maggi.Water.pos	Maggi.Water.Balance
+Maggi.Water.Split.below_integral	Maggi.Water.Split.axis	Maggi.Water.Base	Maggi.Water.Split.chart	Maggi.Water.Split	Maggi.Water.Split.volume_map	Maggi.Water.productVol	Maggi.Water.Split.e	Maggi.Water.below	Maggi.Water.Split.factor
+Maggi.Water.Split.factor._proof_4	Maggi.Water.Base
+Maggi.Water.Split.norm	Maggi.Water.Base	Maggi.Water.Split	Maggi.Water.Split.e
+Maggi.Frame.vertical	Maggi.Frame	Maggi.Frame.unit	Maggi.Frame.axis
+Maggi.Water.stepVal
+Maggi.Minimizer.toRepresents	Maggi.Minimizer	Maggi.Represents
+Maggi.Water.le_supPerimeter	Maggi.Polar.integrable	Maggi.Water.smooth_approx	Maggi.Water.supPerimeter	Maggi.Water.normal_int	Maggi.Water.compact_cutoff	Maggi.Represents.toPolar	Maggi.Represents.gaussGreen	Maggi.Water.Admissible	Maggi.Water.supPerimeter._proof_1	Maggi.Polar.unit	Maggi.Represents
+Maggi.Frame.slope_bound	Maggi.Frame.P	Maggi.Frame.slope	Maggi.Frame.slope_eq	Maggi.Frame	Maggi.Frame.proj
+Maggi.Water.Base
+Maggi.Water.fieldsIn	Maggi.Water.fieldsIn._proof_2	Maggi.Water.fieldsIn._proof_3	Maggi.Water.fieldsIn._proof_4	Maggi.Water.fields
+Maggi.Water.coordinates	Maggi.Frame.mk	Maggi.Frame.P	Maggi.Frame
+Maggi.Water.improve	Maggi.Water.Means.linear	Maggi.Water.moments	Maggi.Water.slopeVec	Maggi.Water.Means	Maggi.Water.Slab.orient	Maggi.Water.pos	Maggi.Water.Slab.unit	Maggi.Water.moment	Maggi.Water.Slab	Maggi.Water.scale_back	Maggi.Water.pos_le	Maggi.Water.height
+Maggi.Water.first_variation	Maggi.Minimizer.hΛ	Maggi.Water.Variation	Maggi.Water.local_change	Maggi.Water.Transport	Maggi.Water.flow	Maggi.Minimizer	Maggi.Water.divP	Maggi.Minimizer.real_compare	Maggi.Water.Transport._proof_1	Maggi.Represents
+Maggi.Water.count_phase._proof_3
+Maggi.Water.total
+Maggi.Water.strain.eq_1	Maggi.Water.strain._proof_1	Maggi.Water.EndR	Maggi.Water.strain._proof_2	Maggi.Water.strain	Maggi.Water.strain._proof_3
+Maggi.Water.moll_bound	Maggi.Water.moll_lim	Maggi.Water.moll_support	Maggi.Water.moll	Maggi.Water.smoothen
+Maggi.Water.Glue.cuts._proof_3	Maggi.Water.Glue.cuts._proof_2
+Maggi.Water.smooth_approx	Maggi.Water.smoothen_c1	Maggi.Water.l1_dense	Maggi.Water.smoothen
+Maggi.Water.Split.chart._proof_1
+Maggi.Water.Step.hd	Maggi.Water.Step.δ	Maggi.Water.Step
+Maggi.Water.from_bv	Maggi.Minimizer.toRepresents	Maggi.Water.from_transport	Maggi.Water.tangent_of_cuts	Maggi.Water.Transport	Maggi.Water.bounds_of_glue	Maggi.Water.iso_of_gauss	Maggi.Minimizer	Maggi.Water.Glue.cuts	Maggi.Cuts	Maggi.reducedBoundary	Maggi.normal	Maggi.Water.Planes	Maggi.Water.Glue	Maggi.AdaptedGraph
+Maggi.Water.from_transport	Maggi.Water.TangentLaw	Maggi.Water.MassBounds.estimates	Maggi.Water.MassBounds	Maggi.Water.Transport	Maggi.Minimizer	Maggi.reducedBoundary	Maggi.normal	Maggi.Water.conditional_21_8	Maggi.AdaptedGraph
+Maggi.Water.Motion.piola	Maggi.Water.Motion.all_change	Maggi.Water.EndR	Maggi.Water.strain	Maggi.Water.classical_weak	Maggi.Water.divergence	Maggi.Water.Motion.pull	Maggi.Water.Motion.source	Maggi.Water.Motion	Maggi.Water.WeakDiv	Maggi.Water.Motion.e	Maggi.Water.Motion.back	Maggi.Water.Motion.inverse_smooth	Maggi.Water.Motion.J
+Maggi.Water.inv_zero	Maggi.Water.strain._proof_1	Maggi.Water.strain_deriv	Maggi.Water.EndR	Maggi.Water.strain
+Maggi.Water.probe._proof_1
+Maggi.Water.blendRate	Maggi.Water.stepRate
+Maggi.Water.jacobi_zero	Maggi.Water.EndR	Maggi.Water.strain
+Maggi.Frame.slope_lip	Maggi.Frame.slope_bound	Maggi.Frame.P	Maggi.Frame.slope	Maggi.Frame.slope_eq	Maggi.Frame	Maggi.Frame.axis	Maggi.Frame.proj
+Maggi.Water.cut_upper	Maggi.Minimizer.hΛ	Maggi.Cuts.J	Maggi.phase	Maggi.Minimizer	Maggi.Cuts.hJ	Maggi.Cuts	Maggi.Minimizer.small	Maggi.Cuts.mass_bound	Maggi.Water.volume_ball
+Maggi.Water.div_fun._proof_11	Maggi.Water.divergence._proof_2	Maggi.Water.EndR	Maggi.Water.divergence	Maggi.Water.divergence._proof_3	Maggi.Water.div_int	Maggi.Water.field_spec	Maggi.Water.divergence._proof_1	Maggi.Water.traceOp	Maggi.Water.divergence._proof_4	Maggi.Water.fields
+Maggi.Water.supPerimeter	Maggi.Water.Admissible	Maggi.Water.supPerimeter._proof_1
+Maggi.Water.Estimates.singular	Maggi.Minimizer.toRepresents	Maggi.reduced	Maggi.Polar.singular	Maggi.avg	Maggi.Represents.toPolar	Maggi.Water.Estimates.c	Maggi.Water.Estimates.hc	Maggi.Water.Estimates	Maggi.Minimizer	Maggi.Water.Estimates.density	Maggi.reducedBoundary	Maggi.Polar.reduced_eq
+Maggi.Water.iso_of_gauss._proof_2
+Maggi.Water.fields._proof_2
+Maggi.Water.dominated_lift
+Maggi.Water.traceOp._proof_10
+Maggi.Water.transport_of_green	Maggi.Water.motion_small	Maggi.Water.area_rate	Maggi.Represents.toPolar	Maggi.Water.Transport	Maggi.Water.flow	Maggi.Water.areaPath	Maggi.Water.Motion	Maggi.Water.divP	Maggi.Water.area_init	Maggi.Water.Motion.eq	Maggi.Water.volume_cost	Maggi.Water.Transport._proof_1	Maggi.Water.Motion.represented	Maggi.Water.Motion.e	Maggi.Represents
+Maggi.Frame.split	Maggi.Frame.P	Maggi.Frame
+Maggi.Water.Split.area.eq_1	Maggi.Water.Base	Maggi.Water.Split	Maggi.Water.Split.area._proof_4	Maggi.Water.Split.area	Maggi.Water.Split.area._proof_3	Maggi.Water.Split.lift	Maggi.Water.Split.area._proof_2	Maggi.Water.Split.factor
+Maggi.Water.supReduced	Maggi.reduced	Maggi.Water.localAvg
+Maggi.Water.mixed_limit	Maggi.Water.div_cont	Maggi.Water.divergence	Maggi.Water.mixed	Maggi.Water.joint	Maggi.Water.div_int	Maggi.Water.patchCost	Maggi.Water.joint_meas
+Maggi.Water.outside_lip
+Maggi.Water.SupMinimizer.normalized	Maggi.Water.supPerimeter	Maggi.Water.SupMinimizer
+Maggi.Water.Slab.mk	Maggi.Water.Slab.mk	Maggi.Water.Slab
+Maggi.Water.traceOp._proof_18	Maggi.Water.traceOp._proof_2	Maggi.Water.traceOp._proof_17	Maggi.Water.traceOp._proof_15	Maggi.Water.traceOp._proof_16
+Maggi.Water.div_cont	Maggi.Water.EndR	Maggi.Water.divergence	Maggi.Water.traceOp
+Maggi.openAvg
+Maggi.Water.Split.chart	Maggi.Water.Base	Maggi.Water.Split.chart._proof_1	Maggi.Water.Split	Maggi.Water.Split.e
+Maggi.Water.measurable_div	Maggi.Water.EndR	Maggi.Water.divP	Maggi.Polar.measurable	Maggi.Polar
+Maggi.Water.planes_of_haar._proof_3	Maggi.Water.Base	Maggi.Water.Split	Maggi.Water.weight	Maggi.Water.planes_of_haar._proof_2	Maggi.Water.scale	Maggi.Water.split_exists	Maggi.Water.weight_pos	Maggi.Water.Split.product_eq	Maggi.Water.productVol	Maggi.Water.planes_of_haar._proof_1	Maggi.Water.Split.e	Maggi.Water.Split.factor
+Maggi.Water.traceOp._proof_14	Maggi.Water.traceOp._proof_2
+Maggi.Water.cof._proof_5
+Maggi.Water.Split.factor._proof_7	Maggi.Water.Base	Maggi.Water.Split	Maggi.Water.Split.image_haar	Maggi.Water.Split.e
+Maggi.Water.projected	Maggi.Water.projected._proof_1	Maggi.Water.cutoff
+Maggi.Water.Translate	Maggi.Water.Translate._proof_3	Maggi.Water.Translate._proof_2	Maggi.Water.Translate._proof_1	Maggi.cost
+Maggi.Water.weighted_green	Maggi.Water.div_cont	Maggi.Water.divergence._proof_2	Maggi.Water.rankTrace	Maggi.Water.EndR	Maggi.Represents.gaussGreen	Maggi.Water.divergence	Maggi.Water.source_integrable	Maggi.Water.divergence._proof_3	Maggi.Water.sourceTerm	Maggi.Water.divergence._proof_1	Maggi.Water.traceOp	Maggi.Water.divergence._proof_4	Maggi.Represents
+Maggi.Water.Means.linear	Maggi.Water.slopeVec	Maggi.Water.Means	Maggi.Water.pos	Maggi.Water.moment	Maggi.Water.pos_le	Maggi.Water.height	Maggi.Water.Means.cancel
+Maggi.Water.test_vanish	Maggi.Water.probe_zero	Maggi.Water.shift	Maggi.Water.pos	Maggi.Water.shift.eq_1	Maggi.Water.test	Maggi.Water.test.eq_1	Maggi.Water.pos.eq_1	Maggi.Water.probe
+Maggi.Frame.P	Maggi.Frame
+Maggi.Water.Glue.cuts._proof_4	Maggi.phase	Maggi.Water.Glue	Maggi.Water.Glue.cuts._proof_2	Maggi.Represents
+Maggi.Water.select_level	Maggi.Water.levels	Maggi.Water.instIsProbabilityMeasureRealLevels
+Maggi.Water.Split	Maggi.Water.Split.mk
+Maggi.Water.traceOp._proof_6
+Maggi.Water.probe_zero	Maggi.Water.probe._proof_1	Maggi.Water.probe
+Maggi.Water.rate	Maggi.Water.cutoff
+Maggi.Water.Motion.sample_cont	Maggi.Water.Motion.sample	Maggi.Water.strain._proof_1	Maggi.Water.EndR	Maggi.Water.strain._proof_2	Maggi.Water.strain	Maggi.Water.flow	Maggi.Water.det_smooth	Maggi.Water.Motion.J	Maggi.Water.strain._proof_3
+Maggi.Water.Split.green	Maggi.Water.Split	Maggi.Water.Split.area	Maggi.Represents.mk	Maggi.Water.Split.finite_area	Maggi.Water.Split.scalar_flux	Maggi.Water.below	Maggi.Represents	Maggi.Polar.mk
+Maggi.Water.avg_germ	Maggi.openAvg	Maggi.Water.open_avg_eq	Maggi.Water.localAvg	Maggi.Water.localAvg.eq_1	Maggi.Water.hasAverage	Maggi.Represents
+Maggi.Water.weight	Maggi.Water.weight._proof_1
+Maggi.Water.iso_of_gauss._proof_4	Maggi.Water.iso_of_gauss._proof_2
+Maggi.Water.represents_of_sup	Maggi.Water.fieldsIn	Maggi.Water.supPerimeter	Maggi.Water.Admissible	Maggi.Represents.mk	Maggi.Water.field_spec	Maggi.Water.restrict_field	Maggi.Water.div_fun	Maggi.Water.fields	Maggi.Polar	Maggi.Represents	Maggi.Water.local_polar
+Maggi.Water.grad	Maggi.Water.weight._proof_1
+Maggi.Water.planes_of_haar	Maggi.Water.Base	Maggi.Water.planes_of_haar._proof_3	Maggi.Water.weight	Maggi.Water.planes_of_haar._proof_2	Maggi.Water.scale	Maggi.Water.Planes.mk	Maggi.Water.planes_of_haar._proof_4	Maggi.Water.planes_of_haar._proof_1	Maggi.Water.Planes
+Maggi.Water.motion_small	Maggi.Water.strain._proof_1	Maggi.Water.strain.eq_1	Maggi.Water.EndR	Maggi.Water.strain._proof_2	Maggi.Water.strain	Maggi.Water.flow	Maggi.Water.det_smooth	Maggi.Water.Motion	Maggi.Water.det_one	Maggi.Water.Motion.mk	Maggi.Water.strain._proof_3
+Maggi.Water.iso_of_gauss._proof_7	Maggi.Water.iso_of_gauss._proof_2	Maggi.phase_pow	Maggi.Water.phase_half	Maggi.Represents.measurableSet	Maggi.phase	Maggi.Water.iso_of_gauss._proof_5	Maggi.Water.volume_ball	Maggi.phaseRadius	Maggi.Water.count_phase	Maggi.Represents
+Maggi.Water.sweep_flux	Maggi.Polar.integrable	Maggi.cost.eq_1	Maggi.Water.rankTrace	Maggi.Represents.toPolar	Maggi.Represents.gaussGreen	Maggi.cost	Maggi.Polar.unit	Maggi.Represents
+Maggi.Water.expense	Maggi.Water.blendRate	Maggi.Water.blend	Maggi.Water.budget
+Maggi.Water.moments	Maggi.Water.weight	Maggi.Water.grad	Maggi.Water.slopeVec	Maggi.Water.Slab.height_le	Maggi.Water.pos	Maggi.Water.moment.eq_1	Maggi.Water.weight._proof_1	Maggi.Water.moment	Maggi.Water.Slab	Maggi.Water.kernel_estimate	Maggi.Water.slopeVec.eq_1	Maggi.Water.pos_le	Maggi.Water.height	Maggi.Water.grad_bound
+Maggi.Water.mass.eq_1	Maggi.Water.weight	Maggi.Water.pos	Maggi.Water.mass
+Maggi.Water.repair	Maggi.Water.normal_int	Maggi.Represents.toPolar	Maggi.Represents.gaussGreen	Maggi.Water.divergence	Maggi.Represents.mk	Maggi.Water.field_spec	Maggi.Water.restrict_field	Maggi.Water.patchCost	Maggi.Water.div_fun	Maggi.Polar.measurable	Maggi.Water.fields	Maggi.Polar.unit	Maggi.Water.flux_fun	Maggi.Polar	Maggi.Represents	Maggi.Water.local_polar	Maggi.Polar.mk
+Maggi.Cuts.phase_lower	Maggi.Cuts.iso	Maggi.Minimizer.hΛ	Maggi.phase_pow	Maggi.Cuts.I	Maggi.Cuts.phases	Maggi.noncollapse	Maggi.Cuts.J	Maggi.phase	Maggi.Cuts.hI	Maggi.Minimizer	Maggi.Cuts.hJ	Maggi.Cuts	Maggi.Minimizer.small	Maggi.Cuts.mass_bound	Maggi.phaseRadius
+Maggi.Water.raw_deriv	Maggi.Water.raw	Maggi.Water.rate	Maggi.Water.cutoff._proof_1	Maggi.Water.deriv_cutoff	Maggi.Water.cutoff
+Maggi.Water.Track	Maggi.Water.Slab
+Maggi.Water.productVol._proof_1	Maggi.Water.Base
+Maggi.Water.LocFinitePerimeter	Maggi.Water.supPerimeter
+Maggi.Water.K._proof_2
+Maggi.Water.shift	Maggi.Water.pos
+Maggi.Water.blend_deriv	Maggi.Water.blendRate	Maggi.Water.stepRate	Maggi.Water.blend	Maggi.Water.rate_positive	Maggi.Water.blendRate.eq_1	Maggi.Water.sourceTerm
+Maggi.Water.surfaceMap._proof_6
+Maggi.Water.Estimates.hM	Maggi.Water.Estimates	Maggi.Water.Estimates.M
+Maggi.Water.count_lower
+Maggi.Water.area_rate	Maggi.Water.strain._proof_1	Maggi.Water.strain.eq_1	Maggi.Water.measurable_div	Maggi.Water.at_zero_cof	Maggi.Water.EndR	Maggi.Water.strain._proof_2	Maggi.Water.cof	Maggi.Water.strain	Maggi.Water.areaPath	Maggi.Water.divP	Maggi.Water.divP._proof_2	Maggi.Water.surface_zero	Maggi.Polar.measurable	Maggi.Water.surfaceMap	Maggi.Water.surface_smooth	Maggi.Polar.unit	Maggi.Polar	Maggi.Water.strain._proof_3
+Maggi.Water.MassBounds.mk	Maggi.Water.MassBounds.mk	Maggi.Water.MassBounds	Maggi.Water.pos	Maggi.Water.Slab	Maggi.Water.mass
+Maggi.Water.seed_of_mass	Maggi.Water.raw	Maggi.Water.shift	Maggi.Water.Seed._proof_1	Maggi.Water.Seed	Maggi.Water.weighted	Maggi.Water.weighted_limit	Maggi.Water.mass	Maggi.Water.scale_integral
+Maggi.Water.supPerimeter_eq	Maggi.Water.le_supPerimeter	Maggi.Water.supPerimeter	Maggi.Water.supPerimeter_le	Maggi.Represents
+Maggi.Water.normal_int	Maggi.Polar.measurable	Maggi.Polar.unit	Maggi.Polar
+Maggi.Water.SupMinimizer.openA	Maggi.Water.SupMinimizer
+Maggi.cost.eq_1	Maggi.cost
+Maggi.Water.stepRate
+Maggi.Water.SupMinimizer	Maggi.Water.SupMinimizer.mk
+Maggi.Water.restrict_field._proof_8	Maggi.Water.restrict_field._proof_7	Maggi.Water.field_spec	Maggi.Water.fields
+Maggi.Water.Step.ε	Maggi.Water.Step
+Maggi.choose_scale
+Maggi.Minimizer.hΛ	Maggi.Minimizer
+Maggi.Water.Split.lift.eq_1	Maggi.Water.Base	Maggi.Water.Split	Maggi.Water.Split.lift	Maggi.Water.Split.e
+Maggi.Water.Seed._proof_1
+Maggi.Water.normal_local	Maggi.Water.supReduced	Maggi.openAvg	Maggi.Water.avg_germ	Maggi.reduced	Maggi.Water.reduced_iff_local	Maggi.avg	Maggi.Represents.toPolar	Maggi.Water.localAvg	Maggi.Water.supNormal	Maggi.reducedBoundary	Maggi.Polar.reduced_eq	Maggi.normal	Maggi.Water.supNormal.eq_1	Maggi.Polar.ball_limits	Maggi.Represents	Maggi.normal_spec
+Maggi.Water.Glue.compare	Maggi.Minimizer.toRepresents	Maggi.Minimizer.hΛ	Maggi.Minimizer	Maggi.Minimizer.real_compare	Maggi.Water.Glue	Maggi.Represents
+Maggi.Water.Split.norm_in	Maggi.Water.Split.norm	Maggi.Water.Base	Maggi.Water.Split	Maggi.Water.Split.e
+Maggi.Water.Field.init	Maggi.Water.Slab	Maggi.Water.Field
+Maggi.Water.blend	Maggi.Water.stepVal
+Maggi.Water.supPerimeter_le.match_1	Maggi.Water.Admissible
+Maggi.Water.restrict_field._proof_10	Maggi.Water.field_spec	Maggi.Water.restrict_field._proof_9	Maggi.Water.fields
+Maggi.Water.levels
+Maggi.phase_pow	Maggi.phase	Maggi.phaseRadius
+Maggi.Water.rate_positive	Maggi.Water.stepRate	Maggi.Water.transition_pos
+Maggi.Water.Iso.hI	Maggi.Water.Iso.I	Maggi.Water.Iso
+Maggi.Water.Split.image_haar	Maggi.Water.Base	Maggi.Water.Split	Maggi.Water.Split.e
+Maggi.Water.probe_c1	Maggi.Water.deriv_pos_square	Maggi.Water.probe._proof_1	Maggi.Water.cutoff	Maggi.Water.probe
+Maggi.Water.Slab.inside	Maggi.Water.Slab
+Maggi.Water.const_phase	Maggi.Water.div_zero	Maggi.Water.divergence	Maggi.Represents.mk	Maggi.Represents	Maggi.Polar.mk
+Maggi.Water.blend_supp	Maggi.Water.blend
+Maggi.Water.calibrate	Maggi.Represents.toPolar	Maggi.Represents.measurableSet	Maggi.Represents.gaussGreen	Maggi.Polar.unit	Maggi.Represents
+Maggi.Water.compact_cutoff
+Maggi.Water.Motion.preimage	Maggi.Water.flow	Maggi.Water.Motion	Maggi.Water.Motion.eq	Maggi.Water.Motion.e
+Maggi.Cuts.mk	Maggi.Cuts.mk	Maggi.phase	Maggi.Cuts	Maggi.phaseRadius	Maggi.Represents
+Maggi.Water.direction
+Maggi.Water.iso_of_gauss._proof_1
+Maggi.Water.planes_of_haar._proof_2
+Maggi.Water.Motion.rateAt	Maggi.Water.EndR	Maggi.Water.flow	Maggi.Water.Motion.rateAt._proof_2	Maggi.Water.Motion.rateAt._proof_4	Maggi.Water.Motion.rateAt._proof_1	Maggi.Water.Motion.rateAt._proof_3	Maggi.Water.traceOp	Maggi.Water.Motion.J
+Maggi.Water.traceOp._proof_3
+Maggi.Water.part_bound._proof_3
+Maggi.Water.div_zero	Maggi.Water.divergence
+Maggi.Water.budget
+Maggi.Water.flux_bound	Maggi.Water.EndR	Maggi.Water.cof	Maggi.Water.flow	Maggi.Polar.unit	Maggi.Polar
+Maggi.Water.Iso.I	Maggi.Water.Iso
+Maggi.Water.SupMinimizer.hr	Maggi.Water.SupMinimizer
+Maggi.Water.slopeVec	Maggi.Water.grad	Maggi.Water.pos	Maggi.Water.height
+Maggi.Water.Split.area._proof_4
+Maggi.Water.wrong_order	Maggi.Water.Translate	Maggi.Represents.toPolar	Maggi.Represents.measurableSet	Maggi.Water.pairs	Maggi.Polar.nonneg	Maggi.Water.Translate._proof_3	Maggi.cost	Maggi.Represents
+Maggi.Water.bounds_of_glue._proof_4
+Maggi.Water.traceOp._proof_13
+Maggi.Water.restrict_field._proof_4
+Maggi.Water.expense_average	Maggi.Water.stepVal	Maggi.Water.blendRate	Maggi.Water.expense	Maggi.Water.blend	Maggi.Water.levels	Maggi.Water.budget	Maggi.Water.value_integral	Maggi.Water.rate_continuous	Maggi.Water.layer_int	Maggi.Water.instIsProbabilityMeasureRealLevels	Maggi.Water.blend_cont	Maggi.Water.rate_integral
+Maggi.Water.theorem21_8	Maggi.Water.from_glue	Maggi.Water.glue_of_haar	Maggi.Minimizer	Maggi.Water.theorem21_8._proof_1	Maggi.reducedBoundary	Maggi.normal	Maggi.AdaptedGraph
+Maggi.Water.Balance.mean	Maggi.Water.raw	Maggi.Water.Balance.variation	Maggi.Water.projected	Maggi.Water.rate	Maggi.Water.weight	Maggi.Water.shift	Maggi.Water.pos	Maggi.Water.cutoff._proof_1	Maggi.Water.weight._proof_1	Maggi.Water.Balance.posα	Maggi.Water.Balance.seed	Maggi.Water.mean_of_rate	Maggi.Water.balance_bound	Maggi.Water.Balance
+Maggi.Water.value_integral	Maggi.Water.size_levels	Maggi.Water.stepVal	Maggi.Water.levels	Maggi.Water.instIsProbabilityMeasureRealLevels	Maggi.Water.stepVal.eq_1
+Maggi.Water.Motion.deriv	Maggi.Water.Motion.smooth	Maggi.Water.strain	Maggi.Water.flow	Maggi.Water.Motion	Maggi.Water.flow_deriv	Maggi.Water.Motion.eq	Maggi.Water.Motion.e
+Maggi.Water.tangent_of_cuts	Maggi.Water.TangentLaw	Maggi.Minimizer.toRepresents	Maggi.Water.tangent_of_translate	Maggi.Minimizer	Maggi.Cuts	Maggi.Water.translate_of_gauss
+Maggi.Water.Slab.height_le	Maggi.Water.Slab.edge	Maggi.Water.pos	Maggi.Water.Slab	Maggi.Water.pos.eq_1	Maggi.Water.height.eq_1	Maggi.Water.height
+Maggi.Water.total_flux	Maggi.Water.direction.eq_1	Maggi.Water.total	Maggi.Water.direction	Maggi.Water.total.eq_1
+Maggi.Water.Motion.speed_div	Maggi.Water.Motion.speed	Maggi.Water.Motion.rateAt	Maggi.Water.rankTrace	Maggi.Water.Motion.smooth	Maggi.Water.EndR	Maggi.Water.strain	Maggi.Water.divergence	Maggi.Water.flow	Maggi.Water.Motion.rateAt._proof_2	Maggi.Water.Motion.rateAt._proof_4	Maggi.Water.Motion.rateAt._proof_1	Maggi.Water.Motion.rateAt._proof_3	Maggi.Water.Motion.rateAt.eq_1	Maggi.Water.Motion	Maggi.Water.Motion.eq	Maggi.Water.traceOp	Maggi.Water.Motion.e	Maggi.Water.Motion.back	Maggi.Water.Motion.J
+Maggi.Water.capFun._proof_1
+Maggi.Water.patch	Maggi.Water.TangentLaw	Maggi.Polar.localL1	Maggi.Water.Step.ha1	Maggi.Minimizer.toRepresents	Maggi.Water.Step.hd	Maggi.Water.Track	Maggi.Water.K._proof_2	Maggi.Water.Step.ε	Maggi.reduced	Maggi.avg	Maggi.Represents.toPolar	Maggi.Minimizer.openA	Maggi.Water.Step.track	Maggi.Water.Slab.restrict	Maggi.Water.Step.r₀	Maggi.Water.Step.hr	Maggi.Water.K._proof_3	Maggi.Water.field_of_tracks	Maggi.Water.turn	Maggi.Water.Slab	Maggi.Minimizer	Maggi.Water.Step.δ	Maggi.Water.Step.he	Maggi.Water.K	Maggi.Minimizer.boundary	Maggi.Water.Step.ha	Maggi.Water.Field	Maggi.Water.Track.tangent	Maggi.Water.Slab.move	Maggi.Water.Step.a	Maggi.normal	Maggi.Water.turn._proof_1	Maggi.Water.Field.reduced	Maggi.Water.Step	Maggi.Water.Field.N	Maggi.Polar.unit	Maggi.normal_spec
+Maggi.Water.sweep_bound	Maggi.Water.sweep_flux	Maggi.Water.sweep_deriv	Maggi.cost	Maggi.Represents
+Maggi.Water.Means	Maggi.Water.Means.mk
+Maggi.reduced
+Maggi.Water.Slab.edge	Maggi.Water.Slab.inside	Maggi.Water.Slab.outside	Maggi.Water.Slab
+Maggi.Water.expense_pos	Maggi.Water.blendRate	Maggi.Water.expense	Maggi.Water.blend	Maggi.Water.rate_positive	Maggi.Water.blend_smooth
+Maggi.Water.MassBounds.estimates	Maggi.Water.MassBounds.estimates._proof_2	Maggi.Water.TangentLaw	Maggi.Water.Estimates.mk	Maggi.Water.MassBounds	Maggi.Water.Transport	Maggi.Water.MassBounds.M	Maggi.Water.Estimates	Maggi.Minimizer	Maggi.Water.MassBounds.hM	Maggi.Water.MassBounds.hc	Maggi.Water.MassBounds.c
+Maggi.Water.traceOp._proof_21	Maggi.Water.EndR	Maggi.Water.traceOp._proof_19
+Maggi.Water.strain_deriv	Maggi.Water.EndR	Maggi.Water.strain
+Maggi.Water.phase_half	Maggi.Water.phase_half._proof_4	Maggi.phase	Maggi.Water.phase_half._proof_2	Maggi.Water.phase_half._proof_1	Maggi.Water.phase_half._proof_3
+Maggi.Water.divergence._proof_2
+Maggi.Water.norm_l1_l2
+Maggi.reduced_support	Maggi.reduced	Maggi.avg
+Maggi.Polar.singular	Maggi.reduced	Maggi.avg	Maggi.null_of_density	Maggi.Polar.concentrated	Maggi.Polar
+Maggi.Water.Estimates.mk	Maggi.Water.Estimates.mk	Maggi.Water.pos	Maggi.Water.Estimates	Maggi.Water.Slab	Maggi.Water.mass	Maggi.Water.Balance
+Maggi.Water.areaPath.eq_1	Maggi.Water.EndR	Maggi.Water.cof	Maggi.Water.areaPath
+Maggi.Water.Motion.all_change	Maggi.Water.Motion.change	Maggi.Water.Motion	Maggi.Water.Motion.e	Maggi.Water.Motion.J
+Maggi.Water.reduced_iff_local	Maggi.Water.supReduced	Maggi.openAvg	Maggi.Water.avg_germ	Maggi.Water.localAvg	Maggi.reducedBoundary	Maggi.Represents
+Maggi.Water.scale	Maggi.Water.Base	Maggi.Water.diskVol	Maggi.Water.productVol
+Maggi.Water.MassBounds	Maggi.Water.MassBounds.mk
+Maggi.Water.test_deriv	Maggi.Water.shift	Maggi.Water.probe_c1	Maggi.Water.pos	Maggi.Water.test	Maggi.Water.probe
+Maggi.Water.Planes.c	Maggi.Water.Planes
+Maggi.Water.rate_continuous	Maggi.Water.blendRate	Maggi.Water.stepRate
+Maggi.Water.traceOp._proof_8
+Maggi.Water.SupMinimizer.mk	Maggi.Water.supPerimeter	Maggi.Water.LocFinitePerimeter	Maggi.Water.SupMinimizer	Maggi.Water.SupMinimizer.mk
+Maggi.Water.transition_pos	Maggi.Water.transition_mono
+Maggi.Water.Estimates.localBall	Maggi.Water.Estimates.c	Maggi.Water.pos	Maggi.Water.Estimates	Maggi.Water.Slab	Maggi.Water.mass	Maggi.Water.Balance	Maggi.Water.Estimates.M
+Maggi.Water.rankTrace
+Maggi.avg
+Maggi.Water.scale_kernel	Maggi.Water.weight	Maggi.Water.shift	Maggi.Water.pos	Maggi.Water.cutoff._proof_1	Maggi.Water.weight._proof_1	Maggi.Water.shift.eq_1	Maggi.Water.weight.eq_1	Maggi.Water.pos.eq_1	Maggi.Water.cutoff	Maggi.Water.cutoff.eq_1
+Maggi.Water.total_lt._proof_1
+Maggi.Water.Field.C	Maggi.Water.Field
+Maggi.Water.at_zero_cof	Maggi.Water.strain._proof_1	Maggi.Water.cof._proof_5	Maggi.Water.EndR	Maggi.Water.strain._proof_2	Maggi.Water.cof	Maggi.Water.cof._proof_4	Maggi.Water.adj_one	Maggi.Water.cof._proof_8	Maggi.Water.cof._proof_6	Maggi.Water.det_one	Maggi.Water.cof._proof_9	Maggi.Water.strain._proof_3	Maggi.Water.cof._proof_7
+Maggi.Represents.toPolar	Maggi.Polar	Maggi.Represents
+Maggi.Water.traceOp._proof_7
+Maggi.Water.grad.eq_1	Maggi.Water.grad	Maggi.Water.weight._proof_1
+Maggi.Minimizer.openA	Maggi.Minimizer
+Maggi.Frame.pythagoras	Maggi.Frame.split	Maggi.Frame.P	Maggi.Frame
+Maggi.Water.part_bound._proof_2
+Maggi.Water.support	Maggi.Minimizer.toRepresents	Maggi.reduced	Maggi.avg	Maggi.Represents.toPolar	Maggi.Minimizer	Maggi.Polar.concentrated	Maggi.Minimizer.boundary
+Maggi.GraphRegular	Maggi.GraphRegular._proof_1
+Maggi.Water.noCap	Maggi.Water.crossing
+Maggi.Frame.slope	Maggi.Frame.P	Maggi.Frame	Maggi.Frame.slope._proof_1	Maggi.Frame.slope._proof_2	Maggi.Frame.slope._proof_6	Maggi.Frame.slope._proof_4	Maggi.Frame.slope._proof_5	Maggi.Frame.slope._proof_3
+Maggi.Water.Motion.test_deriv	Maggi.Water.Motion.sample	Maggi.Water.Motion.speed	Maggi.Water.Motion.sample_cont	Maggi.Water.Motion.preimage	Maggi.Water.Motion.rateAt	Maggi.Water.Motion.speed_div	Maggi.Represents.measurableSet	Maggi.Water.Motion.smooth	Maggi.Water.EndR	Maggi.Water.cof	Maggi.Water.Motion.change	Maggi.Water.divergence	Maggi.Water.flow	Maggi.Water.Motion.speed_support	Maggi.Water.Motion.testVol	Maggi.Water.Motion.rate_cont	Maggi.Water.Motion	Maggi.Water.Motion.testVol.eq_1	Maggi.Water.Motion.flux	Maggi.Water.Motion.speed.eq_1	Maggi.Water.Motion.eq	Maggi.Water.Motion.sample.eq_1	Maggi.Water.Motion.e	Maggi.Water.Motion.sample_diff	Maggi.Water.Motion.inverse_smooth	Maggi.Water.Motion.J	Maggi.Water.div_supp	Maggi.Represents
+Maggi.Water.tangent_of_translate	Maggi.Water.TangentLaw	Maggi.Minimizer.hr	Maggi.Minimizer.toRepresents	Maggi.Water.Slab.mk	Maggi.Water.Translate	Maggi.Water.wrong_order	Maggi.avg	Maggi.Represents.toPolar	Maggi.Minimizer.openA	Maggi.Water.closure_volume	Maggi.Water.Slab	Maggi.Minimizer	Maggi.Cuts	Maggi.Minimizer.boundary	Maggi.Polar.avg_norm	Maggi.Water.volume_ball	Maggi.Polar.ball_cost	Maggi.Represents.upper	Maggi.cost
+Maggi.Water.sourceTerm.eq_1	Maggi.Water.sourceTerm
+Maggi.Represents.measurableSet	Maggi.Represents
+Maggi.Water.split_exists	Maggi.Water.Base	Maggi.Water.coordinates	Maggi.Frame.P	Maggi.Water.Split	Maggi.Frame.pythagoras	Maggi.Frame	Maggi.Water.Split.mk	Maggi.Water.horizontal
+Maggi.Water.Motion.smooth	Maggi.Water.Motion
+Maggi.Water.EndR
+Maggi.Water.strain._proof_2
+Maggi.Water.diskVol	Maggi.Water.Base
+Maggi.Water.Split.volume_map	Maggi.Water.Base	Maggi.Water.Split.chart	Maggi.Water.Split	Maggi.Water.scale	Maggi.Water.Split.product_eq	Maggi.Water.productVol	Maggi.Water.Split.e	Maggi.Water.Split.factor
+Maggi.Water.cof	Maggi.Water.cof._proof_5	Maggi.Water.EndR	Maggi.Water.strain._proof_2	Maggi.Water.strain	Maggi.Water.cof._proof_4	Maggi.Water.cof._proof_8	Maggi.Water.cof._proof_6	Maggi.Water.cof._proof_9	Maggi.Water.strain._proof_3	Maggi.Water.cof._proof_7
+Maggi.Water.Variation	Maggi.Water.divP
+Maggi.Water.Slab.orient	Maggi.Water.Slab.mk	Maggi.Water.Slab.inside	Maggi.Water.noCap	Maggi.Water.Slab.unit	Maggi.Water.Slab.outside	Maggi.Water.Slab	Maggi.Water.sides
+Maggi.Water.productVol.eq_1	Maggi.Water.Base	Maggi.Water.productVol._proof_1	Maggi.Water.productVol	Maggi.Water.productVol._proof_2
+Maggi.Water.from_glue	Maggi.Minimizer.toRepresents	Maggi.Water.from_bv	Maggi.Water.transport_of_green	Maggi.Water.planes_of_haar	Maggi.Minimizer.openA	Maggi.Minimizer	Maggi.reducedBoundary	Maggi.normal	Maggi.Water.Glue	Maggi.AdaptedGraph
+Maggi.Water.open_avg_eq	Maggi.Water.supPerimeter	Maggi.openAvg	Maggi.Water.supPerimeter_eq	Maggi.Water.compact_cutoff	Maggi.Represents.toPolar	Maggi.Represents.gaussGreen	Maggi.Water.moll_lim	Maggi.Water.moll	Maggi.Water.cutoff_flux	Maggi.Represents
+Maggi.Water.taylorPos._proof_2
+Maggi.Water.strain	Maggi.Water.strain._proof_1	Maggi.Water.EndR	Maggi.Water.strain._proof_2	Maggi.Water.strain._proof_3
+Maggi.Water.local_change	Maggi.Water.flow
+Maggi.Water.Planes.mk	Maggi.Water.Planes.mk	Maggi.Water.mass	Maggi.Water.below	Maggi.Water.Planes	Maggi.Represents
+Maggi.Water.Step.track	Maggi.Water.Step.ha1	Maggi.Water.Step.hd	Maggi.Water.Track	Maggi.Water.Step.ε	Maggi.Water.Slab.restrict	Maggi.Water.Slab.unit	Maggi.Water.Step.r₀	Maggi.Water.Step.tilt	Maggi.Water.turn	Maggi.limit_bound	Maggi.Water.Slab	Maggi.Water.Step.δ	Maggi.Water.Step.ha	Maggi.Water.Step.a	Maggi.Water.turn._proof_1	Maggi.Water.Step	Maggi.forcing_rate	Maggi.Water.Slab.compare
+Maggi.Water.Slab.restrict	Maggi.Water.Slab.mk	Maggi.Water.Slab.inside	Maggi.Water.Slab.unit	Maggi.Water.Slab.outside	Maggi.Water.Slab
+Maggi.Water.Estimates.c	Maggi.Water.Estimates
+Maggi.Water.pairs
+Maggi.Water.pos
+Maggi.Water.WeakDiv.mollify	Maggi.Water.rankTrace	Maggi.Water.EndR	Maggi.Water.smoothen.eq_1	Maggi.Water.smoothen._proof_23	Maggi.Water.WeakDiv	Maggi.Water.traceOp	Maggi.Water.smoothen._proof_22	Maggi.Water.smoothen
+Maggi.Water.phase_half._proof_4
+Maggi.Water.SupMinimizer.measurableSet	Maggi.Water.SupMinimizer
+Maggi.Water.Means.mk	Maggi.Water.Means	Maggi.Water.pos	Maggi.Water.Means.mk	Maggi.Water.moment	Maggi.Water.mass	Maggi.Water.height
+Maggi.Water.Estimates.hc	Maggi.Water.Estimates.c	Maggi.Water.Estimates
+Maggi.Water.cutoff._proof_1
+Maggi.Water.Transport	Maggi.Water.flow	Maggi.Water.divP	Maggi.Water.Transport._proof_1	Maggi.Represents
+Maggi.Water.Slab.unit	Maggi.Water.Slab
+Maggi.Water.cof._proof_4
+Maggi.Represents.gaussGreen	Maggi.Represents
+Maggi.Water.Seed	Maggi.Water.raw	Maggi.Water.shift	Maggi.Water.Seed._proof_1
+Maggi.Water.Step.r₀	Maggi.Water.Step
+Maggi.Water.Motion.change	Maggi.Water.Motion.deriv	Maggi.Water.strain	Maggi.Water.Motion.pos	Maggi.Water.Motion	Maggi.Water.Motion.e	Maggi.Water.Motion.J
+Maggi.Water.Field.mk	Maggi.Water.Field.mk	Maggi.Water.Slab	Maggi.Water.Field
+Maggi.Water.Motion.unit	Maggi.Water.EndR	Maggi.Water.strain	Maggi.Water.Motion
+Maggi.Water.restrict_field._proof_6	Maggi.Water.field_spec	Maggi.Water.fields
+Maggi.Water.Slab.outside	Maggi.Water.Slab
+Maggi.Water.blendRate.eq_1	Maggi.Water.blendRate	Maggi.Water.stepRate
+Maggi.Frame.slope_eq	Maggi.Frame.P	Maggi.Frame.slope	Maggi.Frame
+Maggi.Water.pack_strip
+Maggi.Water.moment.eq_1	Maggi.Water.weight	Maggi.Water.pos	Maggi.Water.moment	Maggi.Water.height
+Maggi.Water.smoothen_c1	Maggi.Water.smoothen.eq_1	Maggi.Water.smoothen._proof_23	Maggi.Water.smoothen._proof_22	Maggi.Water.smoothen
+Maggi.Water.weight_pos	Maggi.Water.Base	Maggi.Water.weight	Maggi.Water.weight._proof_1	Maggi.Water.weight.eq_1
+Maggi.Frame	Maggi.Frame.mk
+Maggi.Water.SupMinimizer.toMinimizer	Maggi.Water.supPerimeter_mono	Maggi.Water.supPerimeter	Maggi.Water.SupMinimizer.normalized	Maggi.Water.represents_of_sup	Maggi.Water.supPerimeter_eq	Maggi.Water.SupMinimizer	Maggi.Water.SupMinimizer.hr	Maggi.Represents.measurableSet	Maggi.Water.SupMinimizer.measurableSet	Maggi.Water.SupMinimizer.small	Maggi.Minimizer.mk	Maggi.Water.SupMinimizer.locFinite	Maggi.Minimizer	Maggi.Water.SupMinimizer.compare	Maggi.Represents	Maggi.Water.SupMinimizer.hΛ
+Maggi.Water.Step.hr	Maggi.Water.Step.r₀	Maggi.Water.Step
+Maggi.Water.Step.tilt	Maggi.Water.Step.ε	Maggi.Water.Step.r₀	Maggi.Water.Slab	Maggi.Water.Step.δ	Maggi.Water.Step.a	Maggi.Water.Step
+Maggi.Cuts.I	Maggi.Cuts
+Maggi.Water.MassBounds.M	Maggi.Water.MassBounds
+Maggi.Water.Split.product_eq	Maggi.Water.Split.norm	Maggi.Water.Base	Maggi.Water.Split	Maggi.Water.productVol._proof_1	Maggi.Water.scale	Maggi.Water.diskVol	Maggi.Water.productVol	Maggi.Water.scale.eq_1	Maggi.Water.Split.e	Maggi.Water.productVol._proof_2	Maggi.Water.Split.factor
+Maggi.Water.moll_cont	Maggi.Water.smoothen.eq_1	Maggi.Water.smoothen._proof_23	Maggi.Water.smoothen._proof_22	Maggi.Water.smoothen
+Maggi.Water.profile_formula	Maggi.Water.weight._proof_1	Maggi.Water.profile	Maggi.Water.profile_formula._proof_1
+Maggi.Cuts.phases	Maggi.Cuts.J	Maggi.phase	Maggi.Minimizer	Maggi.Minimizer.normalized	Maggi.Cuts	Maggi.Cuts.mass_bound
+Maggi.Water.hilbert_flux	Maggi.Water.dominated_lift	Maggi.Water.norm_l1_l2
+Maggi.Water.blend_smooth	Maggi.Water.blend
+Maggi.Water.projected._proof_1
+Maggi.Water.K._proof_3
+Maggi.Water.div_fun._proof_12	Maggi.Water.divergence._proof_2	Maggi.Water.EndR	Maggi.Water.divergence	Maggi.Water.divergence._proof_3	Maggi.Water.field_spec	Maggi.Water.divergence._proof_1	Maggi.Water.traceOp	Maggi.Water.divergence._proof_4	Maggi.Water.fields
+Maggi.Water.iso_of_gauss._proof_3	Maggi.Water.iso_of_gauss._proof_2
+Maggi.Water.glue_of_haar	Maggi.Water.outside_lip	Maggi.Water.repair	Maggi.Water.const_phase	Maggi.Water.budget	Maggi.Represents.measurableSet	Maggi.Water.joint	Maggi.Water.joint_sub	Maggi.Water.choose_patch	Maggi.Water.patchCost	Maggi.Water.Glue	Maggi.Water.joint_meas	Maggi.Represents
+Maggi.Water.bounds_of_glue._proof_1
+Maggi.noncollapse
+Maggi.Water.fieldsIn._proof_2	Maggi.Water.fields
+Maggi.Water.traceOp._proof_1
+Maggi.Water.smoothen.eq_1	Maggi.Water.smoothen._proof_23	Maggi.Water.smoothen._proof_22	Maggi.Water.smoothen
+Maggi.Water.weight._proof_1
+Maggi.Water.SupMinimizer.small	Maggi.Water.SupMinimizer
+Maggi.Water.planes_of_haar._proof_4	Maggi.Water.Split.area_mass	Maggi.Water.Base	Maggi.Water.Split	Maggi.Water.Split.green	Maggi.Water.weight	Maggi.Water.planes_of_haar._proof_2	Maggi.Water.scale	Maggi.Water.split_exists	Maggi.Water.weight_pos	Maggi.Water.Split.product_eq	Maggi.Water.productVol	Maggi.Water.Split.area	Maggi.Water.mass	Maggi.Water.planes_of_haar._proof_1	Maggi.Water.Split.e	Maggi.Water.Split.finite_area	Maggi.Water.below	Maggi.Water.Split.factor	Maggi.Represents
+Maggi.scale
+Maggi.Water.productVol	Maggi.Water.Base	Maggi.Water.productVol._proof_1	Maggi.Water.productVol._proof_2
+Maggi.Water.Means.upper	Maggi.Water.Means	Maggi.Water.pos	Maggi.Water.mass
+Maggi.Frame.slope._proof_1
+Maggi.Water.Estimates	Maggi.Water.Estimates.mk
+Maggi.Water.closure_volume	Maggi.Cuts.phase_lower	Maggi.phase_pow	Maggi.Cuts.I	Maggi.Cuts.J	Maggi.phase	Maggi.Cuts.hI	Maggi.Minimizer	Maggi.Cuts.hJ	Maggi.Cuts	Maggi.Water.crossing	Maggi.Water.volume_ball	Maggi.phaseRadius
+Maggi.Water.Track.pair	Maggi.Water.Track	Maggi.Water.K._proof_2	Maggi.Water.Slab.edge	Maggi.Water.K._proof_3	Maggi.scale	Maggi.Water.Slab	Maggi.Water.K	Maggi.Water.Track.same
+Maggi.Water.flux_fun._proof_13	Maggi.Water.normal_int	Maggi.Water.field_spec	Maggi.Water.fields	Maggi.Polar
+Maggi.Water.MassBounds.density_one	Maggi.Water.TangentLaw	Maggi.reduced	Maggi.Water.MassBounds	Maggi.avg	Maggi.Water.pos	Maggi.Water.Slab	Maggi.Water.mass	Maggi.Water.MassBounds.plane	Maggi.Water.MassBounds.c
+Maggi.Cuts.J	Maggi.Cuts
+Maggi.Frame.slope._proof_2
+Maggi.Water.Estimates.step	Maggi.Water.Step.mk	Maggi.Water.improve	Maggi.Water.Estimates.hM	Maggi.choose_scale	Maggi.Minimizer.hΛ	Maggi.Water.Estimates.localBall	Maggi.Water.support	Maggi.Water.Estimates.c	Maggi.Water.pos	Maggi.Water.Estimates	Maggi.Water.Balance.posα	Maggi.Water.Slab	Maggi.Minimizer	Maggi.Water.mass	Maggi.Water.Balance	Maggi.Water.Estimates.M	Maggi.Water.Step	Maggi.Water.Balance.means
+Maggi.Water.weighted	Maggi.Water.weight	Maggi.Water.pos
+Maggi.phase
+Maggi.Water.moll_lim	Maggi.Water.moll
+Maggi.Water.classical_weak	Maggi.Water.div_cont	Maggi.Water.div_zero	Maggi.Water.divergence._proof_2	Maggi.Water.rankTrace	Maggi.Water.EndR	Maggi.Water.divergence	Maggi.Water.divergence._proof_3	Maggi.Water.WeakDiv	Maggi.Water.divergence._proof_1	Maggi.Water.traceOp	Maggi.Water.divergence._proof_4	Maggi.Water.div_supp
+Maggi.Water.divergence	Maggi.Water.divergence._proof_2	Maggi.Water.EndR	Maggi.Water.divergence._proof_3	Maggi.Water.divergence._proof_1	Maggi.Water.traceOp	Maggi.Water.divergence._proof_4
+Maggi.Polar.nonneg	Maggi.cost	Maggi.Polar.unit	Maggi.Polar
+Maggi.Water.moment	Maggi.Water.weight	Maggi.Water.pos	Maggi.Water.height
+Maggi.Water.localAvg	Maggi.Water.hasAverage
+Maggi.Water.layer_int	Maggi.Water.levels	Maggi.Water.levels.eq_1
+Maggi.Water.adj_one	Maggi.Water.EndR
+Maggi.Water.deriv_cutoff	Maggi.Water.deriv_pos_square	Maggi.Water.cutoff._proof_1	Maggi.Water.cutoff
+Maggi.Water.flux_int	Maggi.Polar.measurable	Maggi.Polar.unit	Maggi.Polar
+Maggi.Water.flow
+Maggi.Water.scalar_mass	Maggi.Water.dominated_lift	Maggi.Water.capFun	Maggi.Water.cap_smul	Maggi.Water.cap_le	Maggi.Water.le_cap	Maggi.Water.cap_add
+Maggi.Water.fieldsIn._proof_3	Maggi.Water.fields
+Maggi.Water.bounds_of_glue	Maggi.Water.MassBounds.mk	Maggi.Water.MassBounds	Maggi.Water.Planes.c	Maggi.Water.bounds_of_glue._proof_1	Maggi.Cuts.J	Maggi.Water.bounds_of_glue._proof_5	Maggi.Minimizer	Maggi.Cuts	Maggi.Water.bounds_of_glue._proof_3	Maggi.Water.Planes.hc	Maggi.Water.Planes	Maggi.Water.Glue	Maggi.Water.bounds_of_glue._proof_2
+Maggi.Water.iso_of_gauss	Maggi.Water.iso_of_gauss._proof_2	Maggi.Water.iso_of_gauss._proof_4	Maggi.Water.iso_of_gauss._proof_7	Maggi.Water.iso_of_gauss._proof_1	Maggi.Water.iso_of_gauss._proof_3	Maggi.Water.iso_of_gauss._proof_5	Maggi.Water.Iso.mk	Maggi.Water.Iso	Maggi.Water.iso_of_gauss._proof_6	Maggi.Represents
+Maggi.Water.capFun	Maggi.Water.capFun._proof_1
+Maggi.null_of_density
+Maggi.Water.total_lt	Maggi.Water.total	Maggi.Water.total_lt._proof_1	Maggi.Water.total.eq_1
+Maggi.Water.Motion.speed_support	Maggi.Water.Motion.speed	Maggi.Water.Motion.preimage	Maggi.Water.Motion	Maggi.Water.Motion.e
+Maggi.Water.source_integrable	Maggi.Water.sourceTerm
+Maggi.Water.scale.eq_1	Maggi.Water.Base	Maggi.Water.scale	Maggi.Water.diskVol	Maggi.Water.productVol
+Maggi.Water.Balance.posα	Maggi.Water.Balance
+Maggi.Frame.unit	Maggi.Frame
+Maggi.Water.supNormal	Maggi.reduced	Maggi.Water.localAvg
+Maggi.Water.divergence._proof_3
+Maggi.Cuts.hI	Maggi.Cuts.I	Maggi.Cuts
+Maggi.Water.det_smooth	Maggi.Water.EndR
+Maggi.Water.joint_sub._proof_1
+Maggi.Water.moll_support	Maggi.Water.smoothen._proof_23	Maggi.Water.smoothen._proof_22	Maggi.Water.smoothen
+Maggi.Water.Translate._proof_3
+Maggi.Water.areaPath	Maggi.Water.EndR	Maggi.Water.cof
+Maggi.Water.Balance.seed	Maggi.Water.raw	Maggi.Water.shift	Maggi.Water.Balance
+Maggi.Water.traceOp._proof_2
+Maggi.Water.Motion.rateAt._proof_2
+Maggi.Water.field_of_tracks	Maggi.Water.Track	Maggi.Water.K._proof_2	Maggi.Water.Field.mk	Maggi.Water.K._proof_3	Maggi.Water.Track.pair	Maggi.Water.Slab	Maggi.Water.K	Maggi.Water.Field	Maggi.Water.Field.N
+Maggi.Water.turn	Maggi.Water.turn._proof_1
+Maggi.limit_bound
+Maggi.Water.Motion.testVol	Maggi.Water.flow
+Maggi.Water.Motion.rateAt._proof_4
+Maggi.Water.traceOp._proof_17
+Maggi.Water.mixed	Maggi.Water.divergence
+Maggi.normal.eq_1	Maggi.reduced	Maggi.avg	Maggi.normal
+Maggi.Water.sweep_deriv
+Maggi.Water.instIsProbabilityMeasureRealLevels	Maggi.Water.levels
+Maggi.Water.moll	Maggi.Water.moll._proof_1	Maggi.Water.moll._proof_2	Maggi.Water.moll._proof_3
+Maggi.Minimizer.mk	Maggi.Minimizer.mk	Maggi.Minimizer	Maggi.Represents
+Maggi.Water.shift.eq_1	Maggi.Water.shift	Maggi.Water.pos
+Maggi.Water.joint
+Maggi.Water.mean_of_rate	Maggi.Water.raw	Maggi.Water.rate	Maggi.Water.raw_deriv	Maggi.Water.normalize_deriv
+Maggi.Water.weighted_limit	Maggi.Water.weight	Maggi.Water.mass.eq_1	Maggi.Water.pos	Maggi.Water.weight._proof_1	Maggi.Water.weighted	Maggi.Water.weighted.eq_1	Maggi.Water.mass
+Maggi.Water.profile	Maggi.Water.weight	Maggi.Water.pos
+Maggi.Water.graph_of_bounds	Maggi.GraphRegular	Maggi.GraphRegular._proof_1
+Maggi.Frame.axis	Maggi.Frame	Maggi.Frame.unit
+Maggi.Water.smoothen._proof_23
+Maggi.Water.Slab	Maggi.Water.Slab.mk
+Maggi.Water.test	Maggi.Water.shift	Maggi.Water.probe
+Maggi.Water.Split.area	Maggi.Water.Base	Maggi.Water.Split	Maggi.Water.Split.area._proof_4	Maggi.Water.Split.area._proof_3	Maggi.Water.Split.lift	Maggi.Water.Split.area._proof_2	Maggi.Water.Split.factor
+Maggi.Water.localAvg.eq_1	Maggi.Water.localAvg	Maggi.Water.hasAverage
+Maggi.Water.theorem21_8_global	Maggi.Minimizer.toRepresents	Maggi.Water.supReduced	Maggi.Water.SupMinimizer	Maggi.Water.normal_local	Maggi.Water.theorem21_8	Maggi.Water.reduced_iff_local	Maggi.Water.supNormal	Maggi.Minimizer	Maggi.Water.local_patch	Maggi.reducedBoundary	Maggi.normal	Maggi.Water.lift_chart	Maggi.AdaptedGraph
+Maggi.Water.Motion.rateAt._proof_1
+Maggi.Water.traceOp._proof_12	Maggi.Water.traceOp._proof_10	Maggi.Water.traceOp._proof_2	Maggi.Water.traceOp._proof_11
+Maggi.Frame.slope._proof_6
+Maggi.Water.Motion.rateAt._proof_3
+Maggi.Water.cutoff_flux	Maggi.Polar.integrable	Maggi.Polar.measurable	Maggi.Polar.unit	Maggi.Polar
+Maggi.Water.sides
+Maggi.Water.probe_div	Maggi.Water.deriv_pos_square	Maggi.Water.probe._proof_1	Maggi.Water.cutoff._proof_1	Maggi.Water.divP	Maggi.Water.cutoff	Maggi.Water.probe
+Maggi.Water.SupMinimizer.locFinite	Maggi.Water.LocFinitePerimeter	Maggi.Water.SupMinimizer
+Maggi.Water.Split.area._proof_3	Maggi.Water.Base
+Maggi.Water.Motion.rate_cont	Maggi.Water.strain._proof_1	Maggi.Water.Motion.rateAt	Maggi.Water.Motion.smooth	Maggi.Water.EndR	Maggi.Water.strain._proof_2	Maggi.Water.strain	Maggi.Water.Motion.unit	Maggi.Water.flow	Maggi.Water.det_smooth	Maggi.Water.Motion.rateAt._proof_2	Maggi.Water.Motion.rateAt._proof_4	Maggi.Water.Motion.rateAt._proof_1	Maggi.Water.Motion.rateAt._proof_3	Maggi.Water.Motion	Maggi.Water.traceOp	Maggi.Water.Motion.J	Maggi.Water.strain._proof_3
+Maggi.Water.div_int	Maggi.Water.div_cont	Maggi.Water.divergence	Maggi.Water.div_supp
+Maggi.Water.joint_sub	Maggi.Water.joint_sub._proof_1	Maggi.Water.joint
+Maggi.Water.bounds_of_glue._proof_5	Maggi.Minimizer.hr	Maggi.Water.bounds_of_glue._proof_4	Maggi.Water.Planes.c	Maggi.Minimizer.openA	Maggi.Water.pos	Maggi.Water.Slab	Maggi.Minimizer	Maggi.Water.mass	Maggi.Water.single	Maggi.Water.Planes	Maggi.Water.Glue
+Maggi.Water.moll_lip	Maggi.Water.smoothen.eq_1	Maggi.Water.smoothen._proof_23	Maggi.Water.smoothen._proof_22	Maggi.Water.smoothen
+Maggi.Water.Motion.pull	Maggi.Water.EndR	Maggi.Water.Motion	Maggi.Water.Motion.e	Maggi.Water.Motion.J
+Maggi.Water.Motion.pos	Maggi.Water.strain	Maggi.Water.Motion
+Maggi.Water.l1_dense	Maggi.Water.compact_cutoff
+Maggi.Water.total.eq_1	Maggi.Water.total
+Maggi.Water.restrict_field._proof_7	Maggi.Water.field_spec	Maggi.Water.fields
+Maggi.Water.translate_inside	Maggi.Water.compact_cutoff	Maggi.Water.sweep_bound	Maggi.Represents.toPolar	Maggi.Represents.measurableSet	Maggi.Polar.nonneg	Maggi.cost	Maggi.Represents
+Maggi.Water.weight.eq_1	Maggi.Water.weight	Maggi.Water.weight._proof_1
+Maggi.Minimizer	Maggi.Minimizer.mk
+Maggi.Water.cap_smul	Maggi.Water.capFun	Maggi.Water.cap_le	Maggi.Water.le_cap
+Maggi.Minimizer.normalized	Maggi.Minimizer
+Maggi.Water.Admissible
+Maggi.Water.surfaceMap._proof_4
+Maggi.Water.Step.δ	Maggi.Water.Step
+Maggi.Water.weighted.eq_1	Maggi.Water.weight	Maggi.Water.pos	Maggi.Water.weighted
+Maggi.Water.Slab.cover	Maggi.Frame.P	Maggi.Water.Slab.inside	Maggi.Frame.pythagoras	Maggi.Water.Slab.outside	Maggi.Frame	Maggi.Frame.unit	Maggi.Water.Slab	Maggi.Water.sides	Maggi.Water.crossing	Maggi.Water.horizontal
+Maggi.Water.Glue.cuts	Maggi.Water.Iso.bound	Maggi.Water.Glue.cuts._proof_3	Maggi.Water.Glue.cuts._proof_4	Maggi.Water.Iso.hI	Maggi.Cuts.mk	Maggi.Water.Iso.I	Maggi.Cuts	Maggi.Water.Iso	Maggi.Water.Glue	Maggi.Water.Glue.cuts._proof_2	Maggi.Represents
+Maggi.Water.Split.lift	Maggi.Water.Base	Maggi.Water.Split	Maggi.Water.Split.e
+Maggi.Frame.slope._proof_4
+Maggi.Water.SupMinimizer.compare	Maggi.Water.supPerimeter	Maggi.Water.SupMinimizer
+Maggi.Water.Motion.source	Maggi.Water.divergence	Maggi.Water.Motion	Maggi.Water.Motion.e	Maggi.Water.Motion.J
+Maggi.Cuts.hJ	Maggi.Cuts.J	Maggi.Cuts
+Maggi.Polar.concentrated	Maggi.Polar.localL1	Maggi.reduced	Maggi.avg	Maggi.Polar.unit	Maggi.Polar
+Maggi.Water.iso_of_gauss._proof_5
+Maggi.Cuts	Maggi.Cuts.mk
+Maggi.Water.symm_source	Maggi.Water.symm_source._proof_1
+Maggi.Water.Motion.rateAt.eq_1	Maggi.Water.Motion.rateAt	Maggi.Water.EndR	Maggi.Water.flow	Maggi.Water.Motion.rateAt._proof_2	Maggi.Water.Motion.rateAt._proof_4	Maggi.Water.Motion.rateAt._proof_1	Maggi.Water.Motion.rateAt._proof_3	Maggi.Water.traceOp	Maggi.Water.Motion.J
+Maggi.Water.kernel_estimate	Maggi.Water.weight	Maggi.Water.grad	Maggi.Water.grad.eq_1	Maggi.Water.weight._proof_1	Maggi.Water.weight.eq_1
+Maggi.Represents.mk	Maggi.Represents.mk	Maggi.Polar	Maggi.Represents
+Maggi.Water.cof._proof_8
+Maggi.Frame.slope._proof_5
+Maggi.Water.choose_patch	Maggi.Water.mixed_limit	Maggi.Water.select_level	Maggi.Water.expense	Maggi.Water.blend	Maggi.Water.levels	Maggi.Water.blend_supp	Maggi.Water.budget	Maggi.Water.expense_average	Maggi.Water.expense_pos	Maggi.Represents.measurableSet	Maggi.Water.blend_smooth	Maggi.Water.moll_lim	Maggi.Water.mixed	Maggi.Water.moll	Maggi.Water.joint	Maggi.Water.moll_lip	Maggi.Water.mixed_bound	Maggi.Water.patchCost	Maggi.Represents	Maggi.Water.smoothen
+Maggi.Water.flux_fun._proof_14	Maggi.Water.fields
+Maggi.Water.Step.he	Maggi.Water.Step.ε	Maggi.Water.Step
+Maggi.Water.Estimates.density	Maggi.Water.Estimates.localBall	Maggi.Water.Estimates.c	Maggi.Water.pos	Maggi.Water.Estimates	Maggi.Water.Slab	Maggi.Minimizer	Maggi.Minimizer.normalized	Maggi.Water.mass	Maggi.Water.Balance	Maggi.Water.Estimates.M	Maggi.Water.Balance.lower
+Maggi.Water.surfaceMap._proof_7
+Maggi.Water.K	Maggi.Water.K._proof_2	Maggi.Water.K._proof_3
+Maggi.Water.test.eq_1	Maggi.Water.shift	Maggi.Water.test	Maggi.Water.probe
+Maggi.Water.moll._proof_1
+Maggi.Water.traceOp._proof_11
+Maggi.Water.slopeVec.eq_1	Maggi.Water.grad	Maggi.Water.slopeVec	Maggi.Water.pos	Maggi.Water.height
+Maggi.Water.pos.eq_1	Maggi.Water.pos
+Maggi.Water.theorem21_8._proof_1
+Maggi.Water.mass	Maggi.Water.weight	Maggi.Water.pos
+Maggi.Water.scale_back	Maggi.Water.pos	Maggi.Water.pos.eq_1	Maggi.Water.height.eq_1	Maggi.Water.height
+Maggi.Water.planes_of_haar._proof_1	Maggi.Water.Base
+Maggi.Water.mixed_bound	Maggi.Water.blendRate	Maggi.Water.weighted_green	Maggi.Water.expense	Maggi.Water.blend_deriv	Maggi.Water.normal_int	Maggi.Water.blend	Maggi.Water.budget	Maggi.Water.rate_continuous	Maggi.Represents.toPolar	Maggi.Water.sourceTerm.eq_1	Maggi.Represents.measurableSet	Maggi.Water.blend_smooth	Maggi.Water.divergence	Maggi.Water.flux_int	Maggi.Water.source_integrable	Maggi.Water.mixed	Maggi.Water.symm_source	Maggi.Water.sourceTerm	Maggi.Water.flux_le	Maggi.Represents
+Maggi.Water.field_spec	Maggi.Water.fields
+Maggi.Water.profile_formula._proof_1
+Maggi.Water.Motion	Maggi.Water.Motion.mk
+Maggi.Frame.slope._proof_3
+Maggi.Water.Motion.testVol.eq_1	Maggi.Water.flow	Maggi.Water.Motion.testVol
+Maggi.Water.MassBounds.estimates._proof_1
+Maggi.Water.Motion.flux	Maggi.Water.Motion.piola	Maggi.Water.div_cont	Maggi.Water.cof._proof_5	Maggi.Water.Motion.preimage	Maggi.Represents.measurableSet	Maggi.Water.EndR	Maggi.Water.cof	Maggi.Water.strain	Maggi.Water.cof._proof_4	Maggi.Water.Motion.change	Maggi.Water.divergence	Maggi.Water.det_smooth	Maggi.Water.Motion.pull	Maggi.Water.Motion.source	Maggi.Water.cof._proof_8	Maggi.Water.Motion	Maggi.Water.weak_green	Maggi.Water.Motion.inv_cont	Maggi.Water.cof._proof_6	Maggi.Water.Motion.e	Maggi.Water.Motion.jac_cont	Maggi.Water.Motion.J	Maggi.Water.cof._proof_9	Maggi.Water.div_supp	Maggi.Represents	Maggi.Water.cof._proof_7
+Maggi.Water.divP	Maggi.Water.divP._proof_2
+Maggi.Water.sourceTerm
+Maggi.Minimizer.small	Maggi.Minimizer
+Maggi.Water.divP._proof_2
+Maggi.Water.count_phase._proof_2
+Maggi.Water.fields._proof_1
+Maggi.Water.Motion.speed.eq_1	Maggi.Water.Motion.speed	Maggi.Water.Motion	Maggi.Water.Motion.e
+Maggi.Water.MassBounds.hM	Maggi.Water.MassBounds	Maggi.Water.MassBounds.M
+Maggi.Water.cap_le	Maggi.Water.capFun
+Maggi.Water.restrict_field	Maggi.Water.restrict_field._proof_8	Maggi.Water.restrict_field._proof_10	Maggi.Water.restrict_field._proof_4	Maggi.Water.restrict_field._proof_6	Maggi.Water.restrict_field._proof_5	Maggi.Water.fields
+Maggi.Water.Means.minus	Maggi.Water.Means	Maggi.Water.pos	Maggi.Water.moment	Maggi.Water.mass	Maggi.Water.height
+Maggi.Water.blend_cont	Maggi.Water.stepVal	Maggi.Water.blend
+Maggi.Water.Split.e	Maggi.Water.Base	Maggi.Water.Split
+Maggi.Water.surface_zero	Maggi.Water.strain._proof_1	Maggi.Water.inv_zero	Maggi.Water.jacobi_zero	Maggi.Water.cof._proof_5	Maggi.Water.EndR	Maggi.Water.strain._proof_2	Maggi.Water.cof	Maggi.Water.strain	Maggi.Water.cof._proof_4	Maggi.Water.adj_one	Maggi.Water.cof._proof_8	Maggi.Water.divP	Maggi.Water.divP._proof_2	Maggi.Water.cof._proof_6	Maggi.Water.det_one	Maggi.Water.cof._proof_9	Maggi.Water.strain._proof_3	Maggi.Water.cof._proof_7
+Maggi.Water.WeakDiv
+Maggi.Water.flow_deriv	Maggi.Water.EndR	Maggi.Water.strain._proof_2	Maggi.Water.strain	Maggi.Water.flow	Maggi.Water.strain._proof_3
+Maggi.Water.local_patch	Maggi.Water.supPerimeter	Maggi.Water.SupMinimizer.openA	Maggi.Water.SupMinimizer	Maggi.Water.SupMinimizer.toMinimizer	Maggi.Minimizer
+Maggi.Water.area_init	Maggi.Water.areaPath.eq_1	Maggi.Water.at_zero_cof	Maggi.Water.EndR	Maggi.Water.cof	Maggi.Water.areaPath	Maggi.Polar.unit	Maggi.Polar
+Maggi.Water.Motion.eq	Maggi.Water.flow	Maggi.Water.Motion	Maggi.Water.Motion.e
+Maggi.Water.balance_bound	Maggi.Water.raw	Maggi.Water.projected	Maggi.Water.rate	Maggi.Water.cutoff._proof_1	Maggi.Water.projected._proof_1	Maggi.Water.cutoff	Maggi.Water.raw.eq_1	Maggi.Water.rate.eq_1
+Maggi.Water.volume_cost	Maggi.Water.cof_small	Maggi.Water.motion_small	Maggi.Water.flux_bound	Maggi.Represents.toPolar	Maggi.Water.Motion.test_deriv	Maggi.Represents.measurableSet	Maggi.Water.EndR	Maggi.Water.cof	Maggi.Water.local_change	Maggi.Water.flow	Maggi.Water.Motion.testVol	Maggi.Water.Motion	Maggi.Water.Motion.eq	Maggi.Water.Motion.e	Maggi.Represents	Maggi.Water.variation_of_tests
+Maggi.Water.rate_integral	Maggi.Water.stepVal	Maggi.Water.stepRate
+Maggi.Water.restrict_field._proof_5
+Maggi.Water.patchCost	Maggi.Water.divergence
+Maggi.Minimizer.real_compare	Maggi.Minimizer.hΛ	Maggi.Minimizer	Maggi.Minimizer.compare	Maggi.Represents
+Maggi.Minimizer.boundary	Maggi.reduced	Maggi.reduced_support	Maggi.avg	Maggi.Minimizer	Maggi.Minimizer.normalized
+Maggi.Water.weak_green	Maggi.Water.moll_bound	Maggi.Represents.toPolar	Maggi.Water.EndR	Maggi.Water.WeakDiv.mollify	Maggi.Represents.gaussGreen	Maggi.Water.smoothen_c1	Maggi.Water.moll_cont	Maggi.Water.moll_lim	Maggi.Water.moll_support	Maggi.Water.moll	Maggi.Water.WeakDiv	Maggi.Polar.measurable	Maggi.Water.traceOp	Maggi.Polar.unit	Maggi.Represents	Maggi.Water.smoothen
+Maggi.Water.supPerimeter._proof_1
+Maggi.Water.Translate._proof_2
+Maggi.Water.moll._proof_2	Maggi.Water.moll._proof_1
+Maggi.Water.Split.finite_area	Maggi.Water.Base	Maggi.Water.Split	Maggi.Water.Split.area._proof_4	Maggi.Water.Split.area	Maggi.Water.Split.area._proof_3	Maggi.Water.Split.lift	Maggi.Water.Split.lift_iso	Maggi.Water.Split.area._proof_2	Maggi.Water.Split.factor
+Maggi.Water.Split.scalar_flux	Maggi.Water.Split.axis	Maggi.Water.Split.area_integral	Maggi.Water.Split.below_integral	Maggi.Water.Base	Maggi.Water.Split.chart	Maggi.Water.Split	Maggi.Water.productVol	Maggi.Water.Split.area	Maggi.Water.Split.lift	Maggi.Water.Split.e	Maggi.Water.below	Maggi.Water.product_flux	Maggi.Water.Split.factor
+Maggi.Water.Motion.inv_cont	Maggi.Water.EndR	Maggi.Water.strain	Maggi.Water.Motion.unit	Maggi.Water.Motion	Maggi.Water.Motion.jac_cont	Maggi.Water.Motion.J
+Maggi.Water.Iso.mk	Maggi.Water.Iso.mk	Maggi.Water.Iso	Maggi.phaseRadius
+Maggi.Water.Balance	Maggi.Water.Balance.mk
+Maggi.Cuts.mass_bound	Maggi.Minimizer.hΛ	Maggi.Cuts.J	Maggi.phase	Maggi.Minimizer	Maggi.Cuts	Maggi.Minimizer.real_compare	Maggi.Cuts.cut	Maggi.Represents
+Maggi.Water.crossing	Maggi.Water.sides
+Maggi.Water.stepVal.eq_1	Maggi.Water.stepVal
+Maggi.Water.fields._proof_3
+Maggi.Water.transition_mono
+Maggi.Water.Transport._proof_1
+Maggi.Water.Field.near	Maggi.Water.Field	Maggi.Water.Field.N
+Maggi.Water.div_fun	Maggi.Water.div_fun._proof_11	Maggi.Water.div_fun._proof_12	Maggi.Water.divergence	Maggi.Water.fields
+Maggi.Water.MassBounds.plane	Maggi.Water.MassBounds	Maggi.Water.pos	Maggi.Water.Slab	Maggi.Water.mass	Maggi.Water.MassBounds.c
+Maggi.Polar.measurable	Maggi.Polar
+Maggi.Water.bounds_of_glue._proof_3	Maggi.Minimizer.hr	Maggi.Water.cut_upper	Maggi.Water.Planes.c	Maggi.Minimizer.openA	Maggi.Water.bounds_of_glue._proof_1	Maggi.Cuts.J	Maggi.Minimizer	Maggi.Cuts	Maggi.Water.Planes.hc	Maggi.Water.Planes
+Maggi.Water.Motion.represented	Maggi.Water.total_real	Maggi.Water.total	Maggi.Water.Motion.preimage	Maggi.Water.direction	Maggi.Water.total_flux	Maggi.Represents.toPolar	Maggi.Represents.measurableSet	Maggi.Water.EndR	Maggi.Water.cof	Maggi.Water.divergence	Maggi.Water.flow	Maggi.Water.total_lt	Maggi.Water.areaPath	Maggi.Represents.mk	Maggi.Water.Motion	Maggi.Water.Motion.flux	Maggi.Water.Motion.eq	Maggi.Polar.measurable	Maggi.Water.Motion.e	Maggi.Polar.unit	Maggi.Water.Motion.cof_cont	Maggi.Water.total_polar	Maggi.Polar	Maggi.Represents	Maggi.Polar.mk
+Maggi.Water.divergence._proof_1
+Maggi.Water.Field.graph	Maggi.Frame.P	Maggi.Water.Field.init	Maggi.Water.Field.C	Maggi.GraphRegular	Maggi.Frame.slope	Maggi.Frame	Maggi.Water.graph_of_bounds	Maggi.Water.Slab.cover	Maggi.Frame.proj	Maggi.Water.Field	Maggi.Water.Field.hC	Maggi.Water.Field.N	Maggi.AdaptedGraph	Maggi.Water.Field.bounds
+Maggi.Water.traceOp	Maggi.Water.traceOp._proof_4	Maggi.Water.traceOp._proof_18	Maggi.Water.traceOp._proof_14	Maggi.Water.traceOp._proof_6	Maggi.Water.traceOp._proof_3	Maggi.Water.traceOp._proof_13	Maggi.Water.traceOp._proof_21	Maggi.Water.traceOp._proof_8	Maggi.Water.traceOp._proof_7	Maggi.Water.EndR	Maggi.Water.traceOp._proof_1	Maggi.Water.traceOp._proof_2	Maggi.Water.traceOp._proof_12	Maggi.Water.traceOp._proof_9	Maggi.Water.traceOp._proof_19	Maggi.Water.traceOp._proof_20	Maggi.Water.traceOp._proof_5
+Maggi.Water.Iso	Maggi.Water.Iso.mk
+Maggi.Water.Motion.sample.eq_1	Maggi.Water.Motion.sample	Maggi.Water.flow	Maggi.Water.Motion.J
+Maggi.Water.cof._proof_6
+Maggi.Water.cutoff	Maggi.Water.cutoff._proof_1
+Maggi.Water.traceOp._proof_9	Maggi.Water.traceOp._proof_2
+Maggi.Water.det_one	Maggi.Water.EndR
+Maggi.Water.Field.pair	Maggi.Water.Field.C	Maggi.Water.Field	Maggi.Water.Field.N
+Maggi.Water.Step.ha	Maggi.Water.Step.a	Maggi.Water.Step
+Maggi.Water.surfaceMap._proof_1
+Maggi.Water.Estimates.M	Maggi.Water.Estimates
+Maggi.Water.profile.eq_1	Maggi.Water.weight	Maggi.Water.pos	Maggi.Water.profile
+Maggi.Water.phase_half._proof_2
+Maggi.Water.below
+Maggi.Water.pos_le	Maggi.Water.pos	Maggi.Water.pos.eq_1
+Maggi.Frame.proj	Maggi.Frame.P	Maggi.Frame.pythagoras	Maggi.Frame
+Maggi.Water.Field	Maggi.Water.Field.mk
+Maggi.Water.productVol._proof_2
+Maggi.Cuts.cut	Maggi.Cuts.J	Maggi.phase	Maggi.Cuts	Maggi.Represents
+Maggi.reducedBoundary	Maggi.openAvg
+Maggi.Water.room
+Maggi.Water.scale_integral	Maggi.Water.raw	Maggi.Water.weight	Maggi.Water.shift	Maggi.Water.scale_kernel	Maggi.Water.pos	Maggi.Water.weighted	Maggi.Water.cutoff	Maggi.Water.weight_zero
+Maggi.Water.translate_of_gauss	Maggi.Water.Translate	Maggi.Water.Translate._proof_3	Maggi.Water.translate_inside	Maggi.Water.Translate._proof_2	Maggi.Water.Translate._proof_1	Maggi.cost	Maggi.Represents
+Maggi.Water.Split.mk	Maggi.Water.Base	Maggi.Water.Split	Maggi.Water.Split.mk
+Maggi.Water.Track.tangent	Maggi.Water.Track	Maggi.Water.Slab	Maggi.Water.Slab.compare
+Maggi.Water.Slab.move	Maggi.Water.Slab.mk	Maggi.Water.Slab.inside	Maggi.Water.Slab.edge	Maggi.Water.Slab.unit	Maggi.Water.Slab.outside	Maggi.Water.Slab
+Maggi.Water.Planes.flat	Maggi.Water.Planes.c	Maggi.Water.mass	Maggi.Water.below	Maggi.Water.Planes	Maggi.Represents
+Maggi.Water.hasAverage	Maggi.openAvg	Maggi.Represents
+Maggi.Water.Field.hC	Maggi.Water.Field.C	Maggi.Water.Field
+Maggi.Water.Motion.e	Maggi.Water.Motion
+Maggi.Water.Motion.mk	Maggi.Water.EndR	Maggi.Water.strain	Maggi.Water.flow	Maggi.Water.Motion	Maggi.Water.Motion.mk
+Maggi.Water.Planes.hc	Maggi.Water.Planes.c	Maggi.Water.Planes
+Maggi.Water.phase_half._proof_1
+Maggi.Water.traceOp._proof_15
+Maggi.Water.Means.plus	Maggi.Water.Means	Maggi.Water.pos	Maggi.Water.moment	Maggi.Water.mass	Maggi.Water.height
+Maggi.Water.traceOp._proof_16
+Maggi.Water.Balance.lower	Maggi.Water.weight	Maggi.Water.Balance.mean	Maggi.Water.pos	Maggi.Water.weight._proof_1	Maggi.Water.Balance.posα	Maggi.Water.Balance
+Maggi.Water.surfaceMap	Maggi.Water.surfaceMap._proof_8	Maggi.Water.surfaceMap._proof_6	Maggi.Water.EndR	Maggi.Water.surfaceMap._proof_4	Maggi.Water.surfaceMap._proof_7	Maggi.Water.surfaceMap._proof_1	Maggi.Water.surfaceMap._proof_5	Maggi.Water.surfaceMap._proof_2	Maggi.Water.surfaceMap._proof_3
+Maggi.Water.probe	Maggi.Water.probe._proof_1	Maggi.Water.cutoff
+Maggi.Water.Step.a	Maggi.Water.Step
+Maggi.Polar.reduced_eq	Maggi.openAvg	Maggi.reduced	Maggi.reduced_support	Maggi.avg	Maggi.reducedBoundary	Maggi.Polar.ball_limits	Maggi.Polar
+Maggi.normal	Maggi.reduced	Maggi.avg
+Maggi.Water.fieldsIn._proof_4	Maggi.Water.fields
+Maggi.Water.conditional_21_8	Maggi.Water.TangentLaw	Maggi.Minimizer.toRepresents	Maggi.Water.coordinates	Maggi.Water.Estimates.singular	Maggi.Frame.P	Maggi.Water.Field.init	Maggi.Water.patch	Maggi.reduced	Maggi.avg	Maggi.Represents.toPolar	Maggi.Water.Slab.unit	Maggi.Frame	Maggi.Water.Estimates	Maggi.Water.Estimates.step	Maggi.Minimizer	Maggi.Minimizer.boundary	Maggi.Water.Field.graph	Maggi.Water.Field	Maggi.reducedBoundary	Maggi.Polar.reduced_eq	Maggi.normal	Maggi.Water.Step	Maggi.AdaptedGraph
+Maggi.Water.turn._proof_1
+Maggi.Water.symm_source._proof_1
+Maggi.Water.supNormal.eq_1	Maggi.reduced	Maggi.Water.localAvg	Maggi.Water.supNormal
+Maggi.Polar.avg_norm	Maggi.avg	Maggi.Polar.unit	Maggi.Polar
+Maggi.Water.Balance.mk	Maggi.Water.raw	Maggi.Water.projected	Maggi.Water.shift	Maggi.Water.pos	Maggi.Water.Balance	Maggi.Water.Balance.mk
+Maggi.Water.product_flux	Maggi.Water.Base	Maggi.Water.productVol._proof_1	Maggi.Water.productVol.eq_1	Maggi.Water.productVol	Maggi.Water.productVol._proof_2
+Maggi.Water.volume_ball
+Maggi.Water.height.eq_1	Maggi.Water.pos	Maggi.Water.height
+Maggi.Water.Translate._proof_1
+Maggi.Water.balance_of_variation	Maggi.Water.projected	Maggi.Water.test_vanish	Maggi.Water.shift	Maggi.Water.probe_c1	Maggi.Water.test_deriv	Maggi.Water.Variation	Maggi.Water.pos	Maggi.Water.Seed	Maggi.Water.shift.eq_1	Maggi.Water.test	Maggi.Water.probe_div	Maggi.Water.divP	Maggi.Water.Balance	Maggi.Water.cutoff	Maggi.Water.probe	Maggi.Water.Balance.mk	Maggi.Polar.unit	Maggi.Water.probe_le	Maggi.Water.balance_of_variation._proof_2	Maggi.Polar
+Maggi.Polar.ball_cost	Maggi.Polar.integrable	Maggi.avg	Maggi.cost	Maggi.Polar
+Maggi.Water.traceOp._proof_19
+Maggi.Water.le_cap	Maggi.Water.capFun	Maggi.Water.cap_le
+Maggi.Water.Field.reduced	Maggi.Polar.integrable	Maggi.Minimizer.toRepresents	Maggi.reduced	Maggi.avg	Maggi.Water.Field.C	Maggi.Represents.toPolar	Maggi.Minimizer	Maggi.Minimizer.normalized	Maggi.Water.Field.pair	Maggi.Water.Field	Maggi.Water.Field.hC	Maggi.Water.Field.N	Maggi.Water.Field.unit
+Maggi.Water.surface_smooth	Maggi.Water.surfaceMap._proof_8	Maggi.Water.surfaceMap._proof_6	Maggi.Water.EndR	Maggi.Water.det_smooth	Maggi.Water.surfaceMap._proof_4	Maggi.Water.surfaceMap._proof_7	Maggi.Water.surfaceMap	Maggi.Water.surfaceMap._proof_5	Maggi.Water.surfaceMap._proof_3
+Maggi.Water.single	Maggi.Water.recenter	Maggi.Minimizer.toRepresents	Maggi.Minimizer.hΛ	Maggi.Water.Glue.compare	Maggi.Water.Planes.c	Maggi.Represents.measurableSet	Maggi.Water.pos	Maggi.Water.Slab.unit	Maggi.Water.profile	Maggi.Water.Slab	Maggi.Minimizer	Maggi.Water.mass	Maggi.Minimizer.small	Maggi.Water.below	Maggi.Water.Planes.flat	Maggi.Water.Planes.hc	Maggi.Water.volume_ball	Maggi.Water.Planes	Maggi.Water.Glue	Maggi.Water.profile_bounds	Maggi.Water.strip_volume	Maggi.Water.Glue.flat_compare	Maggi.Represents
+Maggi.Water.flux_le	Maggi.Water.flux_int	Maggi.Polar.unit	Maggi.Polar
+Maggi.Water.traceOp._proof_20	Maggi.Water.EndR	Maggi.Water.traceOp._proof_19
+Maggi.Water.supPerimeter_le	Maggi.Water.supPerimeter	Maggi.Water.supPerimeter_le.match_1	Maggi.Represents.toPolar	Maggi.Represents.gaussGreen	Maggi.Water.Admissible	Maggi.Water.supPerimeter._proof_1	Maggi.Polar.unit	Maggi.Represents
+Maggi.Water.Motion.back	Maggi.Water.Motion.deriv	Maggi.Water.EndR	Maggi.Water.strain	Maggi.Water.Motion.unit	Maggi.Water.Motion	Maggi.Water.Motion.e
+Maggi.Water.divergence._proof_4
+Maggi.Water.moll._proof_3	Maggi.Water.moll._proof_1
+Maggi.Represents.upper	Maggi.avg	Maggi.Represents.toPolar	Maggi.Polar.ball_cost	Maggi.cost	Maggi.Represents
+Maggi.Water.count_phase._proof_4
+Maggi.Water.Split.factor._proof_3	Maggi.Water.Base
+Maggi.Water.height	Maggi.Water.pos
+Maggi.Water.Split.factor._proof_5	Maggi.Water.Base	Maggi.Water.productVol._proof_1	Maggi.Water.productVol._proof_2
+Maggi.Water.Means.cancel	Maggi.Water.Means	Maggi.Water.pos	Maggi.Water.Means.upper	Maggi.Water.moment	Maggi.Water.mass	Maggi.Water.Means.minus	Maggi.Water.Means.plus	Maggi.Water.height
+Maggi.Water.Motion.sample_diff	Maggi.Water.Motion.sample	Maggi.Water.Motion.rateAt	Maggi.Water.EndR	Maggi.Water.strain	Maggi.Water.Motion.unit	Maggi.Water.flow	Maggi.Water.Motion.rateAt._proof_2	Maggi.Water.Motion.rateAt._proof_4	Maggi.Water.Motion.rateAt._proof_1	Maggi.Water.Motion.rateAt._proof_3	Maggi.Water.Motion	Maggi.Water.traceOp	Maggi.Water.Motion.J	Maggi.Water.jacobi
+Maggi.Water.Motion.inverse_smooth	Maggi.Water.Motion.deriv	Maggi.Water.Motion.smooth	Maggi.Water.EndR	Maggi.Water.strain	Maggi.Water.Motion.unit	Maggi.Water.flow	Maggi.Water.Motion	Maggi.Water.Motion.eq	Maggi.Water.Motion.e
+Maggi.Water.levels.eq_1	Maggi.Water.levels
+Maggi.Water.Planes	Maggi.Water.Planes.mk
+Maggi.Water.Motion.jac_cont	Maggi.Water.strain._proof_1	Maggi.Water.Motion.smooth	Maggi.Water.EndR	Maggi.Water.strain._proof_2	Maggi.Water.strain	Maggi.Water.Motion	Maggi.Water.Motion.J	Maggi.Water.strain._proof_3
+Maggi.Water.Split.factor._proof_6	Maggi.Water.Base	Maggi.Water.Split	Maggi.Water.Split.image_haar	Maggi.Water.Split.e
+Maggi.Water.Glue	Maggi.Represents
+Maggi.Water.Glue.cuts._proof_2
+Maggi.Water.profile_bounds	Maggi.Water.weight	Maggi.Water.pos	Maggi.Water.profile_formula	Maggi.Water.weight._proof_1	Maggi.Water.profile
+Maggi.Water.lift_chart	Maggi.Frame.P	Maggi.GraphRegular	Maggi.Frame	Maggi.AdaptedGraph
+Maggi.Water.Split.lift_iso	Maggi.Water.Base	Maggi.Water.Split	Maggi.Water.Split.lift.eq_1	Maggi.Water.Split.norm_in	Maggi.Water.Split.lift	Maggi.Water.Split.e
+Maggi.Water.strip_volume	Maggi.Water.Slab.inside	Maggi.Water.Slab.edge	Maggi.Water.Slab.unit	Maggi.Water.Slab.outside	Maggi.Water.pack_strip	Maggi.Water.Slab	Maggi.Water.below
+Maggi.Water.weight_zero	Maggi.Water.weight	Maggi.Water.pos	Maggi.Water.weight._proof_1	Maggi.Water.weight.eq_1	Maggi.Water.pos.eq_1
+Maggi.Water.Motion.J	Maggi.Water.EndR	Maggi.Water.strain
+Maggi.cost
+Maggi.phaseRadius	Maggi.phase
+Maggi.Water.Step	Maggi.Water.Step.mk
+Maggi.Water.Field.N	Maggi.Water.Field
+Maggi.Water.cof._proof_9
+Maggi.Water.count_phase	Maggi.Water.shift_estimate	Maggi.Water.count_phase._proof_3	Maggi.Water.count_lower	Maggi.Represents.measurableSet	Maggi.phase	Maggi.Water.count_phase._proof_2	Maggi.Water.room	Maggi.Water.volume_ball	Maggi.Water.count_phase._proof_4	Maggi.Represents
+Maggi.Water.Field.unit	Maggi.Water.Field	Maggi.Water.Field.N
+Maggi.Water.restrict_field._proof_9	Maggi.Water.field_spec	Maggi.Water.fields
+Maggi.AdaptedGraph	Maggi.Frame.P	Maggi.GraphRegular	Maggi.Frame
+Maggi.Water.cap_add	Maggi.Water.capFun	Maggi.Water.cap_le	Maggi.Water.le_cap
+Maggi.Water.horizontal	Maggi.Frame.P	Maggi.Frame.pythagoras	Maggi.Frame	Maggi.Frame.unit
+Maggi.Water.smoothen._proof_22
+Maggi.Water.surfaceMap._proof_5
+Maggi.Water.grad_bound	Maggi.Water.grad	Maggi.Water.grad.eq_1	Maggi.Water.weight._proof_1
+Maggi.Water.Balance.means	Maggi.Water.weight	Maggi.Water.Balance.mean	Maggi.Water.Slab.height_le	Maggi.Water.Means	Maggi.Water.support	Maggi.Water.pos	Maggi.Water.Means.mk	Maggi.Water.Slab.unit	Maggi.Water.weight._proof_1	Maggi.Water.moment	Maggi.Water.Slab	Maggi.Minimizer	Maggi.Minimizer.normalized	Maggi.Water.mass	Maggi.Water.Balance	Maggi.Water.height.eq_1	Maggi.Water.height
+Maggi.Water.fields	Maggi.Water.fields._proof_2	Maggi.Water.fields._proof_1	Maggi.Water.fields._proof_3
+Maggi.Water.joint_meas	Maggi.Water.joint
+Maggi.Polar.unit	Maggi.Polar
+Maggi.Water.probe_le	Maggi.Water.probe._proof_1	Maggi.Water.probe_zero	Maggi.Water.cutoff._proof_1	Maggi.Water.cutoff	Maggi.Water.probe
+Maggi.Water.Split.area._proof_2
+Maggi.Water.phase_half._proof_3
+Maggi.Polar.ball_limits	Maggi.Polar.integrable	Maggi.openAvg	Maggi.avg	Maggi.Polar
+Maggi.Water.surfaceMap._proof_2
+Maggi.Water.Glue.flat_compare	Maggi.Water.calibrate	Maggi.Water.Glue	Maggi.Represents
+Maggi.Water.normalize_deriv
+Maggi.forcing_rate
+Maggi.Water.Motion.cof_cont	Maggi.Water.cof._proof_5	Maggi.Water.EndR	Maggi.Water.strain._proof_2	Maggi.Water.cof	Maggi.Water.strain	Maggi.Water.cof._proof_4	Maggi.Water.det_smooth	Maggi.Water.cof._proof_8	Maggi.Water.Motion	Maggi.Water.Motion.inv_cont	Maggi.Water.cof._proof_6	Maggi.Water.Motion.jac_cont	Maggi.Water.Motion.J	Maggi.Water.cof._proof_9	Maggi.Water.strain._proof_3	Maggi.Water.cof._proof_7
+Maggi.Water.Field.bounds	Maggi.Frame.vertical	Maggi.Frame.slope_lip	Maggi.Frame.split	Maggi.Frame.P	Maggi.Water.Field.C	Maggi.Frame.pythagoras	Maggi.Frame.slope	Maggi.Frame.slope_eq	Maggi.Frame	Maggi.Water.Field.near	Maggi.Water.Field.pair	Maggi.Water.Field	Maggi.Water.Field.hC	Maggi.Water.Field.N	Maggi.Water.Field.unit
+Maggi.Water.iso_of_gauss._proof_6	Maggi.Water.iso_of_gauss._proof_2	Maggi.Water.iso_of_gauss._proof_5
+Maggi.Minimizer.compare	Maggi.Minimizer	Maggi.Represents
+Maggi.Water.MassBounds.hc	Maggi.Water.MassBounds	Maggi.Water.MassBounds.c
+Maggi.Water.flux_fun	Maggi.Water.flux_fun._proof_13	Maggi.Water.flux_fun._proof_14	Maggi.Water.fields	Maggi.Polar
+Maggi.Water.cutoff.eq_1	Maggi.Water.cutoff._proof_1	Maggi.Water.cutoff
+Maggi.Water.raw.eq_1	Maggi.Water.raw	Maggi.Water.cutoff
+Maggi.Water.traceOp._proof_5
+Maggi.Water.part_bound._proof_4
+Maggi.Water.balance_of_variation._proof_2
+Maggi.Water.total_polar	Maggi.Water.direction.eq_1	Maggi.Water.total	Maggi.Water.direction	Maggi.Polar	Maggi.Polar.mk
+Maggi.Water.part_bound._proof_1
+Maggi.Water.bounds_of_glue._proof_2	Maggi.Water.Planes.c	Maggi.Water.bounds_of_glue._proof_1	Maggi.Cuts.J	Maggi.Cuts.hJ	Maggi.Cuts	Maggi.Water.Planes.hc	Maggi.Water.Planes
+Maggi.Water.Split.factor	Maggi.Water.Split.factor._proof_4	Maggi.Water.Base	Maggi.Water.Split.factor._proof_7	Maggi.Water.Split	Maggi.Water.productVol	Maggi.Water.Split.e	Maggi.Water.Split.factor._proof_3	Maggi.Water.Split.factor._proof_5	Maggi.Water.Split.factor._proof_6
+Maggi.Water.Track.same	Maggi.Water.Track	Maggi.Water.Slab	Maggi.Water.Slab.compare
+Maggi.Water.div_supp	Maggi.Water.divergence._proof_2	Maggi.Water.EndR	Maggi.Water.divergence	Maggi.Water.divergence._proof_3	Maggi.Water.divergence._proof_1	Maggi.Water.traceOp	Maggi.Water.divergence._proof_4
+Maggi.GraphRegular._proof_1
+Maggi.Water.Slab.compare	Maggi.Water.Slab.inside	Maggi.Water.Slab.unit	Maggi.Water.Slab.outside	Maggi.Water.Slab	Maggi.Water.sides
+Maggi.Water.jacobi	Maggi.Water.strain._proof_1	Maggi.Water.strain.eq_1	Maggi.Water.jacobi_zero	Maggi.Water.EndR	Maggi.Water.strain._proof_2	Maggi.Water.strain	Maggi.Water.traceOp	Maggi.Water.strain._proof_3
+Maggi.Polar	Maggi.Polar.mk
+Maggi.Represents	Maggi.Represents.mk
+Maggi.Water.local_polar	Maggi.Water.total_real	Maggi.Water.total	Maggi.Water.direction	Maggi.Water.total_flux	Maggi.Water.hilbert_flux	Maggi.Water.scalar_mass	Maggi.Water.total_lt	Maggi.Water.total_polar	Maggi.Polar
+Maggi.Water.SupMinimizer.hΛ	Maggi.Water.SupMinimizer
+Maggi.Water.MassBounds.rough	Maggi.Water.MassBounds	Maggi.Water.MassBounds.M	Maggi.Water.MassBounds.c
+Maggi.Water.smoothen	Maggi.Water.smoothen._proof_23	Maggi.Water.smoothen._proof_22
+Maggi.Water.MassBounds.c	Maggi.Water.MassBounds
+Maggi.Water.variation_of_tests	Maggi.Water.compact_cutoff
+Maggi.Water.strain._proof_3
+Maggi.Water.surfaceMap._proof_3
+Maggi.Water.cof._proof_7
+Maggi.Polar.mk	Maggi.Polar	Maggi.Polar.mk
+Maggi.Water.rate.eq_1	Maggi.Water.rate	Maggi.Water.cutoff
+Maggi.normal_spec	Maggi.reduced	Maggi.avg	Maggi.normal.eq_1	Maggi.normal

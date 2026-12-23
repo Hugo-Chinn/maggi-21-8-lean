@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>先看懂这一步平坦性改善 · Maggi 21.8</title>
+<style>
+:root{--ink:#12364b;--sea:#006d6a;--accent:#b24815;--muted:#496578;--line:#c6dcd9;--pale:#eff7f5}
+*{box-sizing:border-box}
+body{margin:0;color:var(--ink);font:17px/1.85 "PingFang SC","Microsoft YaHei",sans-serif;background:#fffefa}
+main,header>div{max-width:1010px;padding:0 42px;margin:auto}
+header{background:#10384a;color:#fff;padding:44px 0 28px}header p{max-width:47em;color:#dbedee}header b{color:#82e0cd;letter-spacing:2px;font:600 14px Avenir,sans-serif}
+h1,h2{font-family:"Songti SC","Noto Serif CJK SC",serif;font-weight:700;line-height:1.36;text-wrap:pretty}
+h1{font-size:clamp(30px,4vw,42px);margin:10px 0}
+h2{font-size:clamp(24px,3vw,31px);margin:8px 0 18px}
+h3{font-size:18px;color:var(--sea);margin:20px 0 5px}
+nav{display:flex;flex-wrap:wrap;gap:4px 20px;border-top:1px solid #48717b;padding-top:15px;margin-top:24px}
+nav a{color:#d3f7ef;text-decoration:none;font-size:15px}
+p{margin:9px 0 15px}a{color:var(--sea);text-underline-offset:5px}
+section{padding:35px 0;border-bottom:1px solid var(--line)}
+section>b{display:flex;align-items:center;justify-content:space-between;color:var(--accent);font-size:14px;letter-spacing:.5px}
+strong{color:var(--sea)}em{color:var(--accent);font-style:normal;font-weight:600}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:start}
+.formula{background:var(--pale);border-left:3px solid var(--sea);padding:12px 18px;font:20px/1.75 "Times New Roman","Songti SC",serif;overflow-wrap:anywhere;margin:14px 0}
+sup,sub{font-size:.72em;line-height:0}
+figure{margin:18px 0;padding:18px 24px 14px;background:white;border:1px solid var(--line);border-radius:9px;break-inside:avoid}
+svg{display:block;width:100%;margin:auto}svg text{font-family:"PingFang SC",sans-serif;fill:var(--ink)}
+label{display:flex;gap:12px;align-items:center;flex-wrap:wrap;font-weight:600;font-size:16px}
+input{accent-color:var(--sea);cursor:pointer;min-width:100px;flex:1}
+output{font-variant-numeric:tabular-nums;color:var(--accent)}
+figcaption,small{font-size:15px;color:var(--muted);line-height:1.7}
+details{margin:16px 0 2px;border-top:1px dashed var(--line);padding:10px 0 0}
+summary{cursor:pointer;font-weight:600;color:var(--sea)}
+ol{padding-left:1.4em}li{padding:3px 0}
+footer{padding:26px 0 52px;color:var(--muted);font-size:14px}
+#ans{display:block;text-align:center;background:#fff5ed;font-weight:600;padding:6px 0}
+@media(max-width:740px){main,header>div{padding:0 20px}.pair{display:block}figure{padding:12px 10px}section{padding:26px 0}header{padding:25px 0}h1 span,h2 span{display:block}body{font-size:16px}.formula{font-size:18px;padding:10px 12px}}
+@media print{body{font-size:11pt}nav,input,summary{display:none}header{background:white;color:var(--ink);padding:0}header p{color:var(--ink)}main,header>div{padding:0}section{break-before:page;padding:8px 0}#goal{break-before:auto}figure{max-width:80%;margin:12px auto}details>*{display:block}a{text-decoration:none}}
+</style>
+<header id="top"><div><b>几何分析　 /　 MAGGI 21.8　 /　 读前图解</b>
+<h1>水面弯着，<span>为什么越放大越平？</span></h1>
+<p>先想象手里只有一组界面点，连一条竖线会穿过几次都不知道。我们要从这些点中找出一个更合适的平面，证明观察窗缩小时，界面与平面的偏差缩得更快。整份讲稿最关键的计算都在做这件事。</p>
+<nav><a href="#goal">01　看目标</a><a href="#start">02　找到起点</a><a href="#mean">03　算两次</a><a href="#turn">04　换平面</a><a href="#graph">05　得到图像</a></nav></div></header>
+<main>
+<section id="goal"><b>01　先弄清“平”指什么<a href="水滴与正则性.pdf#page=17">讲稿第 17 页 ↗</a></b>
+<h2>缩小观察窗，<span>为什么还要转动平面？</span></h2>
+<p>假如在半径 <i>r</i> 的球中，所有界面点离一张过球心的平面都不超过 <i>er</i>，就说相对厚度至多是 <i>e</i>。只把半径缩成 <i>ar</i>，旧估计只能给出 <i>er</i> / (<i>ar</i>) = <i>e/a</i>。这个保证反而变差了。</p>
+<figure>
+<label for="a">缩小倍数 a <input type="range" min="2" max="100" value="50" id="a"><output id="oa"></output></label>
+<svg viewBox="0 0 680 260" aria-label="两幅同尺度曲线，左侧与水平线比较，右侧与斜线比较" role="img"><g id="left"></g><g transform="translate(340,0)" id="right"></g></svg>
+<figcaption>把滑块向左拖。两幅图同时把区间 [−a, a] 横纵等比放大到同样大小。青线是同一条示例曲线，虚线是参照线，浅橙色表示容许的竖直误差。图中为便于心算取竖直距离和水平区间，讲稿使用垂直于平面的距离和球。</figcaption>
+</figure>
+<p>这条示例曲线是 <i>Y</i> = 0.40<i>X</i> + 0.48<i>X</i>²。放大后令 <i>X</i> = <i>ax</i>，<i>Y</i> = <i>ay</i>，得到 <i>y</i> = 0.40<i>x</i> + 0.48<i>ax</i>²。在 |<i>x</i>| ≤ 1 上，拿水平线作参照，最大误差趋向 0.40。沿斜线看，最大误差只有 0.48<i>a</i>，趋向零。</p>
+<div class="formula">目标　(r, e, v) → (ar, eq, v′)　　q = a<sup>γ</sup> &lt; 1</div>
+<p>这里 <i>v</i> 是旧平面的单位法向。例子里我们提前知道斜率是 0.40。真实水面连函数都还没写出来，<strong>怎样只用界面点和面积，算出该往哪边转？</strong></p>
+</section>
+<section id="start"><b>02　从平均方向到一份面积<a href="水滴与正则性.pdf#page=5">讲稿第 5–11 页 ↗</a></b>
+<h2>一张很薄的夹层里，能不能藏着好几层界面？</h2>
+<p>几乎极小性的意思是，在允许的小球内改动水滴，最多能省下 Λ 乘改动体积那么多的周长。这个条件限制了水面能怎样折叠。约化点还提供一条线索，小球里的单位外法向按周长测度 μ 取平均后，趋向同一个单位向量 <i>v</i>。让它指向上方。</p>
+<ol>
+<li><strong>水和空气各占多少体积？</strong> 挖空或填满，再和原水滴比较，给出周长上界。相对等周不等式给出反方向的控制。若少数一相太少，反复比较会让它在半径仍为原来一半时就消失，这和球心属于周长测度的支撑相矛盾。两相各占至少固定比例。见第 7–9 页及附录 J。</li>
+<li><strong>水为什么在下方？</strong> 若水点明显高于空气点，分别在二者附近取小球。两相体积下界使我们能找到很多从下方空气走向上方水的点对。但方向偏差的平均趋零，用通量估计可知这类逆向穿越太少。于是水和空气只能在中间一条薄带里交错。见第 9–10 页。</li>
+<li><strong>夹层里有多少面积？</strong> 把水滴同穿过边界点的水平半空间互相替换。两者只在薄带内不同，改动体积小。双向比较便把加权周长夹在一张平面的加权面积附近。见第 11 页。</li>
+</ol>
+<div class="formula">A(p) = α ∫ K<sub>p</sub>(u) dμ　　|A(p) − 1| ≤ τ</div>
+<p>核 <i>K</i> 是一个从中心往外平滑减到零的权重。α 选到恰好让过中心的一张平面读数为 1。<em>这里的 1 是校准结果。</em> 我们没有假定每条竖线只穿过一个点，也还没有得到普通球的面积比公式。</p>
+<details><summary>第 8 页用了第 9 页的工具，会发生循环吗？</summary>
+<p>先读第 6 页的通量表示，再读第 9 页的平移论证和第 33 页的相对等周不等式。它们对一般有限周长集成立，无须两相体积下界。回到第 7–8 页做拼接与密度估计，最后在第 10 页把方向信息和密度合起来。这就是证明的依赖顺序。</p></details>
+</section>
+<section id="mean"><b>03　两次不等式夹住一个数<a href="水滴与正则性.pdf#page=12">讲稿第 12–15 页 ↗</a></b>
+<h2>为什么偏偏把高度写成 1 + h 和 1 − h？</h2>
+<p>球心为 <i>x</i>，记 <i>u</i> = (<i>y</i> − <i>x</i>)/<i>r</i>，<i>p</i> = (<i>z</i> − <i>x</i>)/<i>r</i>。<i>y</i> 是参与积分的点，<i>z</i> 是我们想估计的边界点。把高度也放大，让整条薄带恰好落在 −1 和 1 之间。</p>
+<div class="formula">h(y) = (v · u)/e　　 B(p) = α ∫ h(y) K<sub>p</sub>(u) dμ(y)</div>
+<p>每个空间点都有高度。即使一条竖线上有三个界面点，三个高度也都能参加积分。注意 <i>B</i> 是带符号的加权积分，<strong>没有再除以 A</strong>。</p>
+<p>第 14 页的均值不等式只给上界。假如直接放入 <i>h</i>，它可能为负，推导中被丢掉的项就可能方向不对。加上 1 可以解决符号问题。再对 −<i>h</i> 做同一件事，就多出下界。在质量和变分误差各自满足要求时，得到</p>
+<div class="pair"><div><h3>第一次得到上界</h3><div class="formula">1 + h(z) ≤ A + B + τ<br>h(z) ≤ B + (A − 1 + τ)</div></div><div><h3>第二次得到下界</h3><div class="formula">1 − h(z) ≤ A − B + τ<br>h(z) ≥ B − (A − 1 + τ)</div></div></div>
+<figure>
+<label for="mass">核质量 A <input type="range" id="mass" min="990" max="1500" step="1" value="1008"><output id="om"></output></label>
+<svg viewBox="0 0 660 116" role="img" aria-label="高度可取值的上下界"><path d="M30 65H630" stroke="#85a3aa"/><path d="M330 32V86" stroke="#006d6a" stroke-dasharray="3 3"/><text x="330" y="22" font-size="19" text-anchor="middle">B = 0.30</text><path id="interval" stroke="#b24815" stroke-width="9" stroke-linecap="round"/><g font-size="19" text-anchor="middle"><text x="30" y="99">−0.3</text><text x="330" y="108">0.3</text><text x="630" y="99">0.9</text></g></svg>
+<output id="ans" aria-live="polite"></output>
+<figcaption id="explain"></figcaption></figure>
+<p>当 <i>A</i> ≤ 1 + τ 时，括号内的量至多为 2τ。这解释了第 11 页为什么费力把质量校准到 1。第 14 页还在更小的尺度用到了质量趋于 1，才能从积分恢复中心的函数值。两处用途要分开记。</p>
+<details><summary>第 12–14 页那个向量场怎么想到的？</summary>
+<p>由几乎极小性控制轻推水面时的一阶面积变化。为了测量仿射函数 <i>f</i> 的加权积分，先用径向场 <i>rfs</i>²ξ，其中 ξ = <i>u</i> − <i>p</i>，<i>s</i> = (<i>t</i>²/4 − |ξ|²)₊。导数落到 <i>f</i> 上会多出一个交叉项，其中 <i>b</i> 是对 <i>u</i> 的斜率。利用 ∇<sub>ξ</sub>(<i>s</i>³/6) = −<i>s</i>²ξ，补上 <i>rs</i>³<i>b</i>/6，取投影迹时两项恰好抵消。</p>
+<p>余下的非负项能丢掉，靠的是 <i>f</i> 在球内 μ 几乎处处非负。面积缩放贡献 <i>m</i> 次，权重贡献 4 次，所以对积分除以 <i>t</i><sup>m+4</sup> 再加上线性误差项，便得到单调量。比较 0 附近和 1 两端，才有上面的两次应用。</p></details>
+</section>
+<section id="turn"><b>04　找到新平面<a href="水滴与正则性.pdf#page=16">讲稿第 16–17 页 ↗</a></b>
+<h2>水面还不能求导，可以对什么求导？</h2>
+<p>先分清三个量。<strong>h</strong> 是拿尺子量空间点的高度，随处可算。<strong>g</strong> 要给每个底面位置指定唯一的界面高度，第 20 页才能构造出来。<strong>H</strong> 是理想薄膜模型中的调和函数，提示我们寻找“常数项 + 一次项 + 二次误差”。</p>
+<p>现在已有 |<i>h</i>(<i>z</i>) − <i>B</i>(<i>p</i>)| ≤ 2τ。观察 <i>B</i> 的积分，水滴不动，μ 不动，积分范围也不动。只移动权重的中心 <i>p</i>，我们就知道每个点的权重怎样变。</p>
+<div class="formula">K<sub>p</sub>(u) = (1/4 − |u − p|²)₊²<br>K<sub>p</sub>(u) ≈ K<sub>0</sub>(u) + p · [4(1/4 − |u|²)₊ u]</div>
+<p>把方括号里的向量乘高度，按同一权重系数 α 对 μ 积分，所得向量记为 <i>b</i><sub>★</sub>。第 16 页精确控制了上式省去的误差。对 |<i>p</i>| ≤ <i>a</i>，把三项逐一相加。</p>
+<div class="formula">|h(z) − p · b<sub>★</sub>| ≤ |h(z) − B(p)| + |B(0)| + |B(p) − B(0) − p · b<sub>★</sub>|<br>≤ 2τ + 2τ + 10Ma²</div>
+<p>第二个 2τ 从哪来？令 <i>z</i> = <i>x</i>。球心就在界面上，而且 <i>h</i>(<i>x</i>) = 0。对中心再用一次刚才的误差界，即得 |<i>B</i>(0)| ≤ 2τ。</p>
+<h3>把一次项搬到左边，它就成了新平面的方程</h3>
+<p>将 <i>h</i>(<i>z</i>) = <i>v</i> · <i>p</i> / <i>e</i> 代入，乘回 <i>er</i>，得到</p>
+<div class="formula">|(v − eb<sub>★</sub>) · (z − x)| ≤ er (4τ + 10Ma²).</div>
+<p>取 <i>q</i> = <i>a</i><sup>γ</sup>，先让 40<i>Ma</i> ≤ <i>q</i>，再取 τ = <i>qa</i>/16。两份误差分别至多为 <i>qa</i>/4。新向量 <i>w</i> = <i>v</i> − <i>eb</i><sub>★</sub> 长度至少为 1/2，归一化最多把误差放大两倍。最终距离至多是 <em>(eq)(ar)</em>。除以新半径 <i>ar</i>，这就是开头想要的 <i>eq</i>。</p>
+<details><summary>还要检查什么才能再用一次？</summary>
+<p>上下两侧必须仍分属空气和水。旧方向的两个点 <i>x</i> ± <i>arv</i> 能检验相位，因为 <i>e</i> &lt; <i>a</i>。它们也分居新向量 <i>w</i> 确定的两个严格球冠内。每个球冠凸且不含边界，故其相位固定。另须让初始尺度满足 Λ<i>r</i>/<i>e</i> 足够小，使变分误差可控。下一轮这个比值再乘 <i>a</i>/<i>q</i> ≤ 1。完整选择顺序在第 36 页。</p></details>
+<details><summary>调和极限究竟帮了什么忙？</summary>
+<p>在固定边值、没有外力和体积约束的二次能量模型里，极小者调和。调和函数的平均值性质告诉我们去寻找加权平均，它的一阶展开提示我们转动平面。实际推导用两个带误差的不等式代替平均值等式，用显式核的一次展开代替未知图像的展开。没有使用真实水面高度序列收敛到调和函数的断言。</p></details>
+</section>
+<section id="graph"><b>05　从一个点走到一整片<a href="水滴与正则性.pdf#page=18">讲稿第 18–21 页 ↗</a></b>
+<h2>原点已经有切线，为什么还不能收工？</h2>
+<div class="pair"><div><figure>
+<label for="pos">竖线位置 t <input type="range" id="pos" min="0" max="90" value="65"><output id="op"></output></label>
+<svg viewBox="0 0 360 230" role="img" aria-label="两条抛物线在原点相切，在同一竖线上出现两个交点">
+<path d="M15 115H345" stroke="#94a9b3" stroke-dasharray="6 4"/>
+<path d="M20 23 Q180 207 340 23 M20 207 Q180 23 340 207" fill="none" stroke-width="3" stroke="#006d6a"/>
+<g id="line" stroke="#b24815" fill="#b24815"><path d="M0 9V220" stroke-width="1.5"/><circle id="up" r="5"/><circle id="down" r="5"/></g>
+<circle cx="180" cy="115" r="3" fill="#12364b"/></svg>
+<figcaption>图为 y = ±x²，纵轴略压缩。拖动竖线靠近原点，只要 t &gt; 0，就还有两个交点。这个点集只说明单点趋平的逻辑局限，未声称满足几乎极小性。</figcaption>
+</figure></div>
+<div><p>两条抛物线在原点共享一条切线。在半径 <i>r</i> 内，高度至多为 <i>r</i>²，除以 <i>r</i> 还趋于零。但任取很小的正数 <i>t</i>，同一水平位置上仍有两个点 (<i>t</i>, ±<i>t</i>²)。</p>
+<p>讲稿在附近<strong>每个</strong>边界中心用共同的尺度启动迭代，才能比较任意两点 <i>y</i>、<i>z</i>。局部弦估计给出</p>
+<div class="formula">|v · (z − y)| ≤ |z − y| / 2.</div>
+<p>若两点在同一竖线上，左边就是整条弦的长度，只能有 <i>z</i> = <i>y</i>。这样才排除了图中的双层。</p></div></div>
+<h3>怎样从“至多一个”走到定理的三个结论？</h3>
+<ol>
+<li><strong>局部图像。</strong> 小圆盘上每条竖线的两端分属水和空气，所以中间至少有一个边界点。配合唯一性得到函数 <i>g</i>。再把更精细的弦估计除以水平距离，余项为距离的 γ 次方，趋于零。由此读出导数，再用法向的 Hölder 界控制导数变化。</li>
+<li><strong>相对开。</strong> 迭代方向的极限 <i>N</i> 连续，并在 μ 几乎处处等于原来的外法向。对 <i>N</i> 取越来越小的球平均，在每个支撑点都回到这个单位向量。于是这整片边界都约化。</li>
+<li><strong>奇异部分面积为零。</strong> 球微分定理先给出奇异集周长测度为零。再用小球周长下界把覆盖球半径的 <i>m</i> 次方之和压到任意小。经五倍球覆盖，得到奇异集的 <i>m</i> 维 Hausdorff 测度为零。</li>
+</ol>
+<div class="formula">回看全程　平均法向 → 有向薄层 → 校准加权面积 → 控制高度 → 转动平面 → 每个中心迭代 → 局部可微图像。</div>
+</section>
+<footer><a href="#top">回到开头 ↑</a>　 ·　 <a href="水滴与正则性.pdf">38 页讲稿</a>　 ·　 <a href="上台速查.pdf">上台速查</a><br>这是讲稿的阅读辅助。完整假设与证明分别见第 5 页、正文及附录。图中角度和数值仅供理解。请把本页和两份 PDF 保存在同一文件夹，便于跳转。</footer>
+</main>
+<script>
+const el=id=>document.getElementById(id);
+function redraw(){
+ let a=el('a').value/100;el('oa').value=a.toFixed(2);
+ ['left','right'].forEach((id,i)=>{
+ const k=i*.4,d=.48*a+.4-k,xy=(x,y)=>[170+104*x,128-104*y].join(','),poly=[[-1,-k-d],[1,k-d],[1,k+d],[-1,-k+d]].map(([x,y])=>xy(x,y)).join(' ');
+ el(id).innerHTML='<text text-anchor="middle" x="170" y="22" font-size="19">'+(i?'跟着斜率转动':'保持水平')+'</text><rect x="66" y="32" width="208" height="192" fill="#f8fbfb"/><polygon fill="#fce9d9" points="'+poly+'"/><path d="M'+xy(-1,-k)+'L'+xy(1,k)+'" stroke="#b24815" stroke-dasharray="6 4" stroke-width="2"/><path d="M'+xy(-1,-.4+.48*a)+'Q'+xy(0,-.48*a)+' '+xy(1,.4+.48*a)+'" stroke="#006d6a" fill="none" stroke-width="3"/><circle cx="170" cy="128" r="4" fill="#15334a"/><text x="170" y="249" font-size="19" text-anchor="middle">相对误差 '+d.toFixed(3)+'</text>';
+ });
+}
+function mass(){
+ const A=el('mass').value/1000,d=A-.99;el('om').value=A.toFixed(3);
+ el('interval').setAttribute('d','M'+(330-500*d)+' 65H'+(330+500*d));
+ el('ans').value=(.30-d).toFixed(3)+' ≤ h(z) ≤ '+(.30+d).toFixed(3);
+ el('explain').textContent='固定 B = 0.30，τ = 0.01。误差上界为 '+d.toFixed(3)+'。'+(A<=1.01?'当前满足 |A − 1| ≤ τ，上界不超过 0.02。向右拖动，试试失去质量控制的情形。':'当前超出讲稿的质量假设。即使变分误差很小，也无法从这两式保证 0.02 的精度。');
+}
+function cross(){
+ let t=el('pos').value/100;el('op').value=t.toFixed(2);
+ el('line').setAttribute('transform','translate('+(180+160*t)+' 115)');
+ el('up').setAttribute('cy',-92*t*t);el('down').setAttribute('cy',92*t*t);
+}
+for(let [id,fn] of [['a',redraw],['mass',mass],['pos',cross]]){el(id).oninput=fn;fn()}
+</script></html>
