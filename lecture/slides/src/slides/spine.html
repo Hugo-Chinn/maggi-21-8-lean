@@ -47,6 +47,7 @@
 <p class="cva" style="left:611px;top:170px">空气</p>
 <p class="cvs" style="left:623px;top:262px">水</p>
 <p class="labw" style="left:128px;top:350px"><i>N</i><sub><i>r</i></sub>(<i>x</i>) → ν<sub><i>E</i></sub>(<i>x</i>)</p>
+<p class="labw" style="left:128px;top:396px">μ(<i>A</i> ∖ ∂<sup>∗</sup><i>E</i>) = 0</p>
 <p class="labw" style="left:461px;top:350px">两相体积 ≥ <i>c</i> <i>r</i><sup><i>n</i></sup></p>
 <p class="labw" style="left:461px;top:396px">界面面积 ≈ <i>r</i><sup><i>m</i></sup></p>
 <p class="labw" style="left:794px;top:350px">|<i>v</i> · (<i>y</i> − <i>x</i>)| ≤ <i>e</i> <i>r</i></p>
@@ -55,15 +56,15 @@
 <p class="labw" style="left:1126px;top:350px">(<i>r</i>, <i>e</i>) → (<i>a</i> <i>r</i>, <i>a</i><sup>γ</sup> <i>e</i>)</p>
 <p class="labw" style="left:1459px;top:350px"><i>g</i> ∈ <i>C</i><sup>1,γ</sup></p>
 <p class="labw" style="left:1459px;top:396px">ℋ<sup><i>m</i></sup>(Σ ∖ Σ<sub>reg</sub>) = 0</p>
-<p class="cvs" style="left:128px;top:504px">04　通量公式<br>04　约化点占满周长测度<br>附录 A–C　μ、ν 的构造</p>
-<p class="cvs" style="left:461px;top:504px">07　单向平移估计<br>附录 J　相对等周不等式<br>05　拼接引理<br>06　两相密度</p>
-<p class="cvs" style="left:794px;top:504px">08　有向薄层<br>09　加权单位密度<br>10　弱第一变分</p>
-<p class="cvs" style="left:1126px;top:504px">12　带误差的平均值不等式<br>13　正负高度各用一次<br>14　线性近似<br>15　平坦性改善</p>
-<p class="cvs" style="left:1459px;top:504px">16　每个中心都迭代<br>17　方向比较引理<br>18　图像：单射、满射、求导<br>19　法向识别与覆盖</p>
+<p class="cvs" style="left:128px;top:504px">06–07　周长与通量公式<br>08　μ、ν 的构造<br>09–10　约化点占满测度<br>11–12　光滑与定理 21.8</p>
+<p class="cvs" style="left:461px;top:504px">15　单向平移估计<br>16　相对等周不等式<br>17–18　拼接引理<br>19–20　两相密度</p>
+<p class="cvs" style="left:794px;top:504px">22–23　有向薄层<br>24–25　加权单位密度<br>26–27　弱第一变分</p>
+<p class="cvs" style="left:1126px;top:504px">29–30　理想薄膜与测试场<br>31–32　平均值不等式<br>33　线性近似<br>34　平坦性改善</p>
+<p class="cvs" style="left:1459px;top:504px">36　每个中心都迭代<br>37–38　方向比较与 Hölder<br>39　水面是一张图<br>40–41　相对开与零测</p>
 </div>
 <p class="eyebrow">证明路线</p>
 <h2>证明路线：对水面看得越来越细</h2>
-<p class="lead" style="margin-top:14px">从左到右五步。水面上方是每一步要问的问题，下方是得到的结论和用到的引理（数字是讲稿段号）。</p>
+<p class="lead" style="margin-top:14px">从左到右五步。水面上方是每一步要问的问题，下方是这一步得到的结论，再下面是主要引理和它们在哪一页。</p>
 <div class="foot"><p class="footw">证明路线</p><div class="footr"><p class="footw">共 5 阶段</p><div class="pgw"></div></div></div>
-<aside>这一页是全场的地图。同一片水面，从左到右是五个阶段结束时我们对它的了解。第一步只知道朝向，而且只是平均意义下的：约化点处平均法向收敛到一个单位向量；水面本身可以很乱，细丝、水珠、气泡都还没排除。第二步问多少：用挖空或填满证明水和空气都成团，界面面积和 r 的 m 次方同阶；依次用到单向平移估计、相对等周不等式、拼接引理和两相密度。第三步问位置：水面被夹进薄层，层里只有一张水面，而且受力平衡，也就是平均曲率被 Λ 控制；对应有向薄层、加权单位密度和弱第一变分。第四步问斜率：由受力平衡得到平均值不等式，正负高度各用一次读出斜率，把平面转过去，窗口缩到 a 倍，相对厚度乘上 a 的 γ 次方。第五步把这一步重复无穷多次，得到切平面和 Hölder 连续的法向，水面是 C 一 γ 函数的图像，坏点不占面积。注意证明从头到尾只用小球里的局部信息，不涉及水滴的整体形状。</aside>
+<aside>这一页是全场的地图。定理的假设在第 5 页给出，这里先看路线。同一片水面，从左到右是五个阶段结束时我们对它的了解。第一步只知道朝向，而且只是平均意义下的：约化点处平均法向收敛到一个单位向量，而且这样的点占满了周长测度，坏点按 μ 算是零；但水面本身可以很乱，细丝、水珠、气泡都还没排除。第二步问多少：用挖空或填满证明水和空气都成团，界面面积和 r 的 m 次方同阶；依次用到单向平移估计、相对等周不等式、拼接引理和两相密度。第三步问位置：水面被夹进薄层，层里只有一张水面，而且受力平衡，也就是平均曲率被 Λ 控制；对应有向薄层、加权单位密度和弱第一变分。第四步问斜率：由受力平衡得到平均值不等式，正负高度各用一次读出斜率，把平面转过去，窗口缩到 a 倍，相对厚度乘上 a 的 γ 次方。第五步把这一步重复无穷多次，得到切平面和 Hölder 连续的法向，水面是 C 一 γ 函数的图像，坏点不占面积。注意证明从头到尾只用小球里的局部信息，不涉及水滴的整体形状。</aside>
 </section>

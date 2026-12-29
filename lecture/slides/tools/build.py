@@ -30,6 +30,7 @@ PARTS = [
     ("3-位置", "阶段 3　位置", "stage3", []),
     ("4-斜率", "阶段 4　斜率", "stage4", []),
     ("5-切平面", "阶段 5　切平面", "stage5", []),
+    ("6-附录", "附录　完整证明", "appendix", []),
 ]
 TAIL = ["closing", "thanks"]  # 结尾两页不属于任何一个阶段
 
@@ -227,7 +228,7 @@ def build_notes(order, parts):
     out = ["# 讲稿备注", "", "每页幻灯片的备注，按阶段排列。PPTX 里同样的文字在各页的备注栏。", ""]
     seen = [p for p in parts if p["file"] != PARTS[0][0]]
     intro = parts[0]
-    groups = [("开场", [s for s in intro["slides"] if s not in TAIL])] + [(p["label"], p["slides"]) for p in seen] + [("结尾", TAIL)]
+    groups = [("开场", [s for s in intro["slides"] if s not in TAIL])] + [(p["label"], p["slides"]) for p in seen[:-1]] + [("结尾", TAIL)] + [(p["label"], p["slides"]) for p in seen[-1:]]
     for label, ids in groups:
         out += ["## " + label, ""]
         for sid in ids:
