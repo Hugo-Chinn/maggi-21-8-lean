@@ -116,6 +116,9 @@ EXTRACT_JS = r"""
     if (/^(H1|H2|H3|P)$/.test(tag)) {
       const range = document.createRange();
       range.selectNodeContents(el);
+      // 文字框只取内容区：带底色的“药丸”把内边距留给图片里的底色
+      const pad = [px(cs.paddingTop), px(cs.paddingRight), px(cs.paddingBottom), px(cs.paddingLeft)];
+      rect.x += pad[3]; rect.y += pad[0]; rect.w -= pad[1] + pad[3]; rect.h -= pad[0] + pad[2];
       const t = {tag, cls: el.className, rect, tw: range.getBoundingClientRect().width, size: px(cs.fontSize), lh: px(cs.lineHeight) || px(cs.fontSize) * 1.2,
                  color: cs.color, align: cs.textAlign, nowrap: cs.whiteSpace === 'nowrap', ls: px(cs.letterSpacing),
                  fam: fam(cs.fontFamily), bold: parseInt(cs.fontWeight) >= 600, lines: runsOf(el)};
