@@ -15,7 +15,6 @@
  "cover": "cover",
  "order": [
   "cover",
-  "hypotheses",
   "spine",
   "s1-open",
   "corner",
@@ -57,7 +56,45 @@
   "identify",
   "null",
   "closing",
-  "thanks"
+  "thanks",
+  "ax-index",
+  "ax-build-1",
+  "ax-build-2",
+  "ax-mass-1",
+  "ax-mass-2",
+  "ax-local",
+  "ax-ae",
+  "ax-translate-1",
+  "ax-translate-2",
+  "ax-iso-1",
+  "ax-iso-2",
+  "ax-glue-1",
+  "ax-glue-2",
+  "ax-glue-3",
+  "ax-density-1",
+  "ax-density-2",
+  "ax-slab-1",
+  "ax-slab-2",
+  "ax-single-1",
+  "ax-single-2",
+  "ax-firstvar-1",
+  "ax-firstvar-2",
+  "ax-firstvar-3",
+  "ax-testfield",
+  "ax-mean-1",
+  "ax-mean-2",
+  "ax-pm",
+  "ax-slope",
+  "ax-improve-1",
+  "ax-improve-2",
+  "ax-order",
+  "ax-iterate",
+  "ax-compare",
+  "ax-holder",
+  "ax-graph-1",
+  "ax-graph-2",
+  "ax-identify",
+  "ax-null"
  ],
  "sections": {
   "intro": {
@@ -83,6 +120,10 @@
   "stage5": {
    "description": "阶段 5 切平面：每个中心迭代，法向 Hölder 连续，水面是图，奇异集零测",
    "start": "s5-open"
+  },
+  "appendix": {
+   "description": "附录：各阶段的完整证明，备问用",
+   "start": "ax-index"
   }
  },
  "faces": {
