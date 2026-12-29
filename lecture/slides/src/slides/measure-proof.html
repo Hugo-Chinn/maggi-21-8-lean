@@ -1,0 +1,12 @@
+<section id="measure-proof" lang="zh-Hans" data-transition="fade">
+<p class="eyebrow">阶段 1　·　附录 A–C　·　证明要点</p>
+<h2>μ 和 ν 的构造</h2>
+<div class="steps">
+<div class="step"><p class="stepn">1</p><h3>通量是有界线性泛函</h3><p class="stept">对支撑在紧集 <i>K</i> ⊂ <i>A</i> 内的测试场，记</p><p class="steq"><i>T</i>(<i>X</i>) = ∫<sub><i>E</i></sub> div <i>X</i> d<i>x</i></p><p class="stept">由面积的定义，</p><p class="steq"><i>T</i>(<i>X</i>) ≤ <i>P</i>(<i>E</i>; <i>K</i>) · max<sub><i>K</i></sub> ‖<i>X</i>‖</p></div>
+<div class="step"><p class="stepn">2</p><h3>表示成测度与向量场</h3><p class="stept">Hahn–Banach 延拓，加上 Riesz 表示定理，给出有限测度 μ 和单位向量场 ν：</p><p class="steq"><i>T</i>(<i>X</i>) = ∫ <i>X</i> · ν dμ</p><p class="steq">μ(<i>K</i>) ≤ <i>P</i>(<i>E</i>; <i>K</i>)</p></div>
+<div class="step"><p class="stepn">3</p><h3>质量恰好等于面积</h3><p class="stept">容易的一边是通量不超过质量。难的一边要用光滑场逼近 ν，回收全部质量：</p><p class="steq">μ(<i>V</i>) = <i>P</i>(<i>E</i>; <i>V</i>)</p><p class="stept">对 <i>U</i> 内每个开集 <i>V</i> 成立。</p></div>
+</div>
+<p class="after">不同邻域上的构造给出相同的球平均，所以可以直接说“点 <i>x</i> 处的平均法向”。</p>
+<div class="foot"><p class="footl">阶段 1　朝向</p><div class="footr"><p class="footl">主讲 胡国庆</p><div class="pg"></div></div></div>
+<aside>上确界只是一个数，测度从哪里来？分两步。先用一个正测度统一控制各个方向的通量（Hahn–Banach 加 Riesz–Markov–Kakutani），再在 L² 里用内积把通量写成向量场，做极分解得到 μ 和单位向量 ν。然后证明 μ 在每个开集上恰好等于周长：ν 只是可测的，要依次截断、连续逼近、压回单位球、磨光。细节在讲稿附录 A、B、C。</aside>
+</section>

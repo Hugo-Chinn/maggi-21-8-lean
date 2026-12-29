@@ -6,3 +6,5 @@
 *.trace
 __pycache__/
 *.pyc
+lecture/slides/build/
+node_modules/

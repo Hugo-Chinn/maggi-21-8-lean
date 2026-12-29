@@ -1,0 +1,101 @@
+{
+ "v": 5,
+ "createdOnFiles": {
+  "v": 1,
+  "at": "2026-12-29T03:52:46Z"
+ },
+ "lists": "css",
+ "format": {
+  "v": 1,
+  "shared": [
+   "project/deck.css"
+  ]
+ },
+ "title": "水滴的表面为什么是光滑的：Maggi 定理 21.8",
+ "cover": "cover",
+ "order": [
+  "cover",
+  "hypotheses",
+  "spine",
+  "s1-open",
+  "corner",
+  "model",
+  "perimeter",
+  "measure",
+  "measure-proof",
+  "reduced",
+  "theorem",
+  "gap",
+  "s2-open",
+  "translate",
+  "iso",
+  "glue",
+  "glue-proof",
+  "density",
+  "density-proof",
+  "s3-open",
+  "slab",
+  "slab-proof",
+  "single",
+  "single-proof",
+  "firstvar",
+  "firstvar-proof",
+  "s4-open",
+  "membrane",
+  "testfield",
+  "meanvalue",
+  "pm",
+  "slope",
+  "improve",
+  "s5-open",
+  "iterate",
+  "compare",
+  "holder",
+  "graph",
+  "identify",
+  "null",
+  "closing",
+  "thanks"
+ ],
+ "sections": {
+  "intro": {
+   "description": "定理的假设与证明路线：对水面看得越来越细的五步",
+   "start": "cover"
+  },
+  "stage1": {
+   "description": "阶段 1 朝向：从能量到几乎极小性，周长测度、法向与约化点，定理的结论",
+   "start": "s1-open"
+  },
+  "stage2": {
+   "description": "阶段 2 多少：单向平移估计、相对等周、拼接引理，得到两相密度",
+   "start": "s2-open"
+  },
+  "stage3": {
+   "description": "阶段 3 位置：有向薄层、加权单位密度、弱第一变分",
+   "start": "s3-open"
+  },
+  "stage4": {
+   "description": "阶段 4 斜率：平均值不等式、正负高度消元、线性近似，得到平坦性改善",
+   "start": "s4-open"
+  },
+  "stage5": {
+   "description": "阶段 5 切平面：每个中心迭代，法向 Hölder 连续，水面是图，奇异集零测",
+   "start": "s5-open"
+  }
+ },
+ "faces": {
+  "noto-sans-sc": {
+   "family": "Noto Sans SC",
+   "href": "https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;700;900&display=swap"
+  },
+  "stix-two-text": {
+   "family": "STIX Two Text",
+   "href": "https://fonts.googleapis.com/css2?family=STIX+Two+Text:ital,wght@0,400;0,600;1,400;1,600&display=swap"
+  },
+  "noto-sans-math": {
+   "family": "Noto Sans Math",
+   "href": "https://fonts.googleapis.com/css2?family=Noto+Sans+Math&display=swap"
+  }
+ },
+ "designSystems": []
+}
