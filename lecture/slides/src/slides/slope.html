@@ -1,0 +1,13 @@
+<section id="slope" lang="zh-Hans" data-transition="fade">
+<p class="eyebrow">阶段 4　·　讲稿 14　·　命题</p>
+<h2>线性近似</h2>
+<div class="cols"><div class="text">
+<p class="lead"><i>B</i>(<i>p</i>) 里只有核随 <i>p</i> 移动。对核作一阶展开，<br>记 <i>k</i> = 1/4 − ‖<i>u</i>‖<sup>2</sup>：</p>
+<p class="eq">|<i>K</i><sub><i>p</i></sub>(<i>u</i>) − <i>K</i><sub>0</sub>(<i>u</i>) − <i>p</i> · 4<i>k</i><sub>+</sub><i>u</i>| ≤ 10 ‖<i>p</i>‖<sup>2</sup></p>
+<p class="eq"><i>b</i><sub>⋆</sub> = α ∫ <i>h</i> · 4 <i>k</i><sub>+</sub> <i>u</i> dμ</p>
+<p class="eqk">|<i>h</i>(<i>z</i>) − <i>p</i> · <i>b</i><sub>⋆</sub>| ≤ 4τ + 10 <i>M</i> <i>a</i><sup>2</sup></p>
+<div class="phys"><p class="physl">物理意义</p><p class="physt">还没有图像，却能读出斜率。<br>在 ‖<i>p</i>‖ ≤ <i>a</i> 的范围里，高度几乎等于线性函数 <i>p</i> · <i>b</i><sub>⋆</sub>，<br>也就是水面几乎贴着一张斜平面。</p></div>
+</div><div class="fig"><svg style="position:absolute;left:0;top:0" width="720" height="600" viewBox="0 0 720 600" aria-label="示意：小球里的水面几乎贴着一条斜虚线，这条斜线的斜率就是读出来的斜率"><defs><marker id="a" orient="auto" markerUnits="strokeWidth" markerWidth="6" markerHeight="6" refX="4" refY="3"><path d="M0 0 L6 3 L0 6 Z" fill="#18202B"/></marker><marker id="b" orient="auto" markerUnits="strokeWidth" markerWidth="6" markerHeight="6" refX="4" refY="3"><path d="M0 0 L6 3 L0 6 Z" fill="#F5F1E8"/></marker></defs><path d="M0 372 C150 350 250 320 360 300 S560 262 720 228 L720 600 L0 600 Z" fill="#1E4A80"/><path d="M0 372 C150 350 250 320 360 300 S560 262 720 228" fill="none" stroke="#C5341F" stroke-width="6" stroke-linejoin="round"/><line x1="60" y1="360" x2="660" y2="240" stroke="#EBE5D8" stroke-width="7"/><line x1="60" y1="360" x2="660" y2="240" stroke="#18202B" stroke-width="3" stroke-dasharray="10 9"/><circle cx="360" cy="300" r="150" fill="none" stroke="#EBE5D8" stroke-width="7"/><circle cx="360" cy="300" r="150" fill="none" stroke="#18202B" stroke-width="3" stroke-dasharray="10 9"/><circle cx="360" cy="300" r="10" fill="#EBE5D8"/><circle cx="360" cy="300" r="6.5" fill="#18202B"/></svg><p class="lab" style="left:540px;top:176px"><i>p</i> · <i>b</i><sub>⋆</sub></p><p class="lab" style="left:300px;top:96px"><i>B</i><sub><i>ar</i></sub>(<i>x</i>)</p><p class="labw" style="left:372px;top:314px"><i>x</i></p><p class="labw" style="left:330px;top:470px">偏差 ≤ 4τ + 10<i>M</i> <i>a</i><sup>2</sup></p></div></div>
+<div class="foot"><p class="footl">阶段 4　斜率</p><div class="footr"><p class="footl">主讲 [姓名]</p><div class="pg"></div></div></div>
+<aside>要找更贴合的平面，就要找一个线性函数来近似高度。已有 |h(z) − B(p)| ≤ 2τ。在 B(p) 里，积分区域、测度和 h 全都固定，只有已知的核随 p 移动，所以可以对核求导。把三项误差加起来：2τ、2τ 和核的余项 10Ma²。这和调和函数的 Taylor 展开逐项对应：平均值等式对应 2τ，切平面斜率对应 b⋆，内部估计的余项对应 10M‖p‖²。</aside>
+</section>

@@ -1,0 +1,12 @@
+<section id="slab-proof" lang="zh-Hans" data-transition="fade">
+<p class="eyebrow">阶段 3　·　讲稿 08　·　证明要点</p>
+<h2>有向薄层：证明要点</h2>
+<div class="steps">
+<div class="step"><p class="stepn">1</p><h3>反设：水悬在空气上方</h3><p class="stept">有任意小的 <i>r</i>，球内一个水点 <i>a</i> 比一个空气点 <i>b</i> 高出 <i>d</i> <i>r</i>。各取一小团，半径 <i>s</i> = min(1, <i>d</i>/4) <i>r</i>。由两相密度，两团的体积都至少是 <i>c</i> <i>s</i><sup><i>n</i></sup>。</p></div>
+<div class="step"><p class="stepn">2</p><h3>这样的点对太多</h3><p class="stept">空气团里的 <i>y</i> 到水团里的 <i>z</i>，位移 <i>w</i> = <i>z</i> − <i>y</i> 向上：<i>v</i> · <i>w</i> &gt; <i>d</i> <i>r</i>/2。反常点对的总量至少是</p><p class="steq">|<i>S</i>| |<i>T</i>| ≥ <i>c</i><sup>2</sup> <i>s</i><sup>2<i>n</i></sup></p></div>
+<div class="step"><p class="stepn">3</p><h3>平移估计说它们很少</h3><p class="stept">取 <i>L</i> = 16<i>r</i>/<i>d</i>，按位移统计：</p><p class="steq">|<i>S</i>| |<i>T</i>| ≤ |<i>B</i><sub>4<i>r</i></sub>| <i>L</i> ∫ (1 − <i>v</i> · ν) dμ</p><p class="stept">约化点处右边是 <i>o</i>(<i>r</i><sup>2<i>n</i></sup>)。令 <i>r</i> → 0，矛盾。</p></div>
+</div>
+<p class="after">这一步把阶段 1 的平均朝向和阶段 2 的两相密度合在一起，第一次得到逐点的位置信息。</p>
+<div class="foot"><p class="footl">阶段 3　位置</p><div class="footr"><p class="footl">主讲 [姓名]</p><div class="pg"></div></div></div>
+<aside>反证。若有水点高悬在空气点上方，就数点对：两点各带一团同相的物质，体积由两相密度保证；每一对空气点和水点都是“下气上水”的反常点对。平移估计给出上界：球的体积乘以 L 乘以法向偏差的积分。约化使偏差的平均趋于零，面积上界保证积分不超过 r 的 m 次方量级，所以右边是 r 的 2n 次方的高阶小量。</aside>
+</section>
