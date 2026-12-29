@@ -57,3 +57,6 @@ p{margin:0}
 .ts{color:#4A5462}
 .cv4{position:absolute;left:0;top:430px;width:1920px;height:650px}
 .opw{position:absolute;margin:0;white-space:nowrap;font-family:'Noto Sans SC',Arial,sans-serif;font-size:44px;font-weight:700;line-height:1.3;color:#F5F1E8}
+.opk{position:absolute;margin:0;white-space:nowrap;font-family:'Noto Sans SC',Arial,sans-serif;font-size:44px;font-weight:700;line-height:1.3;color:#18202B}
+.pill{position:absolute;margin:0;white-space:nowrap;font-family:'Noto Sans SC',Arial,sans-serif;font-size:32px;line-height:1.3;color:#F5F1E8;background:#1E4A80;padding:12px 30px;border-radius:40px}
+.nm{position:absolute;margin:0;width:180px;text-align:center;font-family:'Noto Sans SC',Arial,sans-serif;font-size:32px;font-weight:700;line-height:1.2;color:#F5F1E8}

@@ -38,7 +38,7 @@
 
 定稿后合成整套：在 PowerPoint 里把各阶段的页按顺序拷进整套文件，再另存一份 PDF。
 
-**注意**　PPTX 是由 `src/` 转换出来的，在 PPTX 里的改动不会回到 `src/` 和 PDF。重跑 `tools/build.py` 会用 `src/` 的内容覆盖这里所有的 PDF 和 PPTX，手工改过的 PPTX 请先另存。
+**注意**　PPTX 是由 `src/` 转换出来的，在 PPTX 里的改动不会回到 `src/` 和 PDF。重跑 `tools/build.py` 会用 `src/` 的内容覆盖这里所有的 PDF 和 PPTX，手工改过的 PPTX 请先另存。源文件更新后，仓库里只重新提交内容有变化的那几份，其余阶段的 PPTX 不会被覆盖。
 
 ## 从源文件重新生成
 

@@ -92,6 +92,7 @@ function textOpts(t, name) {
 		fontSize: t.size * PT, color: col(t.color), bold: t.bold, wrap: !oneLine, fit: "none",
 		lineSpacing: t.lh * PT, isTextBox: true, objectName: name,
 	};
+	if (o.align === "center") o.x -= slack / 2 / IN; // 居中的字：余量两边各放一半
 	if (isSans(t)) o.fontFace = "+mj-lt";
 	if (t.ls) o.charSpacing = t.ls * PT;
 	return o;
