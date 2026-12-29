@@ -1,12 +1,9 @@
 <section id="glue-proof" lang="zh-Hans" data-transition="fade">
-<p class="eyebrow">阶段 2　·　附录 D–F　·　证明要点</p>
-<h2>拼接引理：证明要点</h2>
-<div class="steps">
-<div class="step"><p class="stepn">1</p><h3>对阈值取平均</h3><p class="stept"><i>t</i> 在 (0, 1) 上均匀取。位置 <i>y</i> 被替换的概率正是 φ(<i>y</i>)：旧界面平均拿掉 ∫ φ dμ，新界面平均添上 ∫ φ dμ<sub><i>H</i></sub>。</p></div>
-<div class="step"><p class="stepn">2</p><h3>接缝的平均代价</h3><p class="stept">φ 在宽 1/<i>L</i> 的壳层里从 1 降到 0。接缝面积对 <i>t</i> 积分，就是壳层里两集合不同处的体积：</p><p class="steq">平均接缝 ≤ <i>L</i> |<i>S</i>|</p></div>
-<div class="step"><p class="stepn">3</p><h3>选出一个阈值</h3><p class="stept">总有一个 <i>t</i> 不超过平均。严格的证明先对光滑权重用通量公式，再用 Fatou 引理选出对所有测试场同时有效的阈值。</p></div>
-</div>
-<p class="after">代入 μ(<i>B</i>) ≤ <i>P</i>(<i>G</i><sub><i>t</i></sub>; <i>B</i>) + Λ |<i>E</i> △ <i>G</i><sub><i>t</i></sub>|，消去 μ(<i>B</i>)，就是加权比较式。</p>
-<div class="foot"><p class="footl">阶段 2　多少</p><div class="footr"><p class="footl">主讲 [姓名]</p><div class="pg"></div></div></div>
-<aside>先讲直觉：阈值随机取，被替换的概率就是权重。再讲接缝：把球面上两集合不同处的面积沿半径积分，就是壳层里两集合不同处的体积。附录 D 到 F 用光滑逼近和 Fatou 引理把这个直觉变成证明，还要用 Hahn–Banach 和 Riesz 表示给竞争集造出周长测度。</aside>
+<p class="crumb"><span style="color:#4A5462">水、空气、界面各有多少</span></p>
+<p class="eyebrow">阶段 2　·　证明思路　·　Lean: <span style="color:#18202B">choose_patch, glue_of_haar</span></p>
+<h2>拼接引理：证明思路</h2>
+<div class="rows" style="gap:10px;margin-top:22px"><div class="rhead"><p class="rh" style="width:370px">思路</p><p class="rh" style="width:400px">要用的引理</p><p class="rh">过程</p></div><div class="rrow"><div class="ra"><p class="rn">1</p><p class="rtt">对阈值取平均</p></div><div class="rb" style="width:400px"><p class="rbt">Fubini：对 <i>t</i> 积分</p></div><div class="rc"><p class="rf">平均拿掉 ∫ φ dμ，平均添上 ∫ φ dμ<sub><i>H</i></sub></p><p class="rx"><i>t</i> 在 (0, 1) 上均匀取，位置 <i>y</i> 被换掉的概率正是 φ(<i>y</i>)。</p></div></div><div class="rrow"><div class="ra"><p class="rn">2</p><p class="rtt">接缝的平均代价</p></div><div class="rb" style="width:400px"><p class="rbt">Lip φ ≤ <i>L</i></p></div><div class="rc"><p class="rf">平均接缝 ≤ <i>L</i> |<i>S</i>|</p><p class="rx">接缝面积对 <i>t</i> 积分，就是壳层里两个集合不同处的体积。</p></div></div><div class="rrow"><div class="ra"><p class="rn">3</p><p class="rtt">选出一个阈值</p></div><div class="rb" style="width:400px"><p class="rbt">Fatou 引理</p><p class="rbt">通量公式（第 8 页）</p></div><div class="rc"><p class="rf">总有一个 <i>t</i> 不超过平均</p><p class="rx">先对光滑权重证，再选出对所有风场都有效的阈值。</p></div></div><div class="rrow"><div class="ra"><p class="rn">4</p><p class="rtt">代入几乎极小性</p></div><div class="rb" style="width:400px"><p class="rbt">几乎极小性（第 6 页）</p></div><div class="rc"><p class="rf">μ(<i>B</i>) ≤ <i>P</i>(<i>G</i><sub><i>t</i></sub>; <i>B</i>) + Λ |<i>E</i> △ <i>G</i><sub><i>t</i></sub>|</p><p class="rx">消去 μ(<i>B</i>)，就是上一页的加权比较式。</p></div></div></div>
+<div class="prop" style="margin-top:18px"><p class="propl">结论</p><p class="propt">∫ φ dμ ≤ ∫ φ dμ<sub><i>H</i></sub> + (<i>L</i> + Λ) |<i>S</i>|。</p></div>
+<div class="foot"><p class="footl">阶段 2　多少</p><div class="footr"><p class="footl">主讲 吴骏</p><div class="pg"></div></div></div>
+<aside>【约 2 分钟；时间紧就只念左边一列】四步。第一步是直觉：阈值 t 随机取，位置 y 被换掉的概率就是权重 φ(y)，所以平均下来，旧界面拿掉 φ 加权的那么多，新界面添上 H 的界面按 φ 加权的那么多。第二步算接缝：把各个阈值处两个集合不同处的面积对 t 积分，就是壳层里两个集合不同处的体积，再乘上坡度的上界 L。第三步，总有一个阈值不超过平均。严格的证明要先对光滑权重用通量公式，再用 Fatou 引理选出一个对所有测试场同时有效的阈值；还要用 Hahn–Banach 和 Riesz 表示给竞争集造出周长测度，就是第 9 页那一套。第四步，把这个竞争集代进几乎极小性，消去 μ(B)，得到加权比较式。细节在讲稿《水滴与正则性》的附录 D、E、F。【Lean：choose_patch 是选阈值那一步，文件 Maggi/ChoosePatch.lean；其余在 Maggi/Gluing.lean。】</aside>
 </section>
