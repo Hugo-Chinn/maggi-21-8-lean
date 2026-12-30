@@ -9,7 +9,7 @@ Maggi 定理 21.8（周长几乎极小集的约化边界正则性）的 Lean 4 �
 - **[一键下载全部材料（ZIP）](https://github.com/Hugo-Chinn/maggi-21-8-lean/archive/refs/heads/main.zip)**
 - [只下载 38 页讲稿 PDF](https://github.com/Hugo-Chinn/maggi-21-8-lean/raw/main/lecture/%E6%B0%B4%E6%BB%B4%E4%B8%8E%E6%AD%A3%E5%88%99%E6%80%A7.pdf)
 - [只下载一页上台速查 PDF](https://github.com/Hugo-Chinn/maggi-21-8-lean/raw/main/lecture/%E4%B8%8A%E5%8F%B0%E9%80%9F%E6%9F%A5.pdf)
-- [只下载 42 页报告幻灯片 PDF](https://github.com/Hugo-Chinn/maggi-21-8-lean/raw/main/lecture/slides/%E6%B0%B4%E6%BB%B4%E7%9A%84%E8%A1%A8%E9%9D%A2%E4%B8%BA%E4%BB%80%E4%B9%88%E6%98%AF%E5%85%89%E6%BB%91%E7%9A%84.pdf)（[可编辑 PPTX](https://github.com/Hugo-Chinn/maggi-21-8-lean/raw/main/lecture/slides/%E6%B0%B4%E6%BB%B4%E7%9A%84%E8%A1%A8%E9%9D%A2%E4%B8%BA%E4%BB%80%E4%B9%88%E6%98%AF%E5%85%89%E6%BB%91%E7%9A%84.pptx)，[分阶段版本](lecture/slides/分阶段/)）
+- [只下载 84 页报告幻灯片 PDF](https://github.com/Hugo-Chinn/maggi-21-8-lean/raw/main/lecture/slides/%E6%B0%B4%E6%BB%B4%E7%9A%84%E8%A1%A8%E9%9D%A2%E4%B8%BA%E4%BB%80%E4%B9%88%E6%98%AF%E5%85%89%E6%BB%91%E7%9A%84.pdf)（[可编辑 PPTX](https://github.com/Hugo-Chinn/maggi-21-8-lean/raw/main/lecture/slides/%E6%B0%B4%E6%BB%B4%E7%9A%84%E8%A1%A8%E9%9D%A2%E4%B8%BA%E4%BB%80%E4%B9%88%E6%98%AF%E5%85%89%E6%BB%91%E7%9A%84.pptx)，[分阶段版本](lecture/slides/分阶段/)）
 
 **离线导读**　下载 ZIP 并解压，用浏览器打开 `lecture/证明导读.html`。它不需要联网。请让它和上面两份 PDF 留在同一文件夹，页内链接才能跳转。在 GitHub 网页上点开 HTML 只会看到源码。
 
@@ -23,7 +23,7 @@ Maggi 定理 21.8（周长几乎极小集的约化边界正则性）的 Lean 4 �
 | 4 | [有限尺度主证明的 Lean 入口](Maggi/Global218.lean) | 定理 `Maggi.Water.theorem21_8_global`。配合[形式化说明](FORMALIZATION.md)和[实际依赖路径](tests/Lean路径.md)阅读。 |
 | 5 | [上台速查](lecture/上台速查.pdf) | 一页纸，演讲时带上台。 |
 | 6 | [离线导读](lecture/证明导读.html) | 可拖动的图示，说明一次“平坦性改善”。下载后打开。 |
-| 7 | [报告幻灯片](lecture/slides/) | 42 页，按“朝向、多少、位置、斜率、切平面”分五个阶段。有整套和分阶段的 PDF、可编辑 PPTX，以及每页的讲稿备注。用法见[说明](lecture/slides/README.md)。 |
+| 7 | [报告幻灯片](lecture/slides/) | 84 页（正文 46 页，附录 38 页），按“朝向、多少、位置、斜率、切平面”分五个阶段。有整套和分阶段的 PDF、可编辑 PPTX，以及每页的讲稿备注。用法见[说明](lecture/slides/README.md)。 |
 
 ## 主定理说了什么
 

@@ -6,5 +6,5 @@
 <div class="prop" style="margin-top:20px"><p class="propl">命题</p><p class="propt"><i>x</i> ∈ Σ，<i>B</i><sub><i>R</i></sub>(<i>x</i>) 是允许球（<i>R</i> &lt; <i>r</i><sub>0</sub>，闭球在 <i>A</i> 内）⟹ 上面两式，常数只依赖维数。</p></div>
 <div class="prop" style="margin-top:4px"><p class="propl">注意</p><p class="propt">面积的上界还要求半径 2<i>R</i> 的球也是允许球。</p></div>
 <div class="foot"><p class="footl">阶段 2　多少</p><div class="footr"><p class="footl">主讲 吴骏</p><div class="pg"></div></div></div>
-<aside>【约 2 分钟】这一段的结论。取边界上一点 x 和以它为心的允许球，V(R) 是球里少数相的体积。第一个式子：少数相至少占 c₀ 的 n 次方乘 R 的 n 次方，也就是水和空气都占固定比例。第二个式子：球里的界面面积和 R 的 m 次方同量级，上下都有界。常数只依赖维数：c₀ 等于 4·2^m·D 的倒数，D = 3I。回到第 13 页的担心：细丝、离群的水珠、小气泡，周围几乎全是另一相，都违反第一个式子，所以图上三个都打了叉。后面想从“这里有一个空气点”推出“这里有一团空气”，靠的就是这一页。最后一行的注意：面积的上界来自把半径 s 和 2s 两个球比较，所以要求两倍的球也是允许球。【Lean：Cuts.phase_lower 是两相体积的下界，Cuts.lower 和 Cuts.mass_bound 是面积的下界和上界。文件 Maggi/Density.lean。】【追问细节：翻到附录第 58、59 页。】</aside>
+<aside>【约 2 分钟】这一段的结论。取边界上一点 x 和以它为心的允许球，V(R) 是球里少数相的体积。第一个式子：少数相至少占 c₀ 的 n 次方乘 R 的 n 次方，也就是水和空气都占固定比例。第二个式子：球里的界面面积和 R 的 m 次方同量级，上下都有界。常数只依赖维数：c₀ 等于 4·2^m·D 的倒数，D = 3I。回到第 13 页的担心：细丝、离群的水珠、小气泡，周围几乎全是另一相，都违反第一个式子，所以图上三个都打了叉。后面想从“这里有一个空气点”推出“这里有一团空气”，靠的就是这一页。最后一行的注意：面积的上界来自把半径 s 和 2s 两个球比较，所以要求两倍的球也是允许球。【Lean：Cuts.phase_lower 是两相体积的下界，Cuts.lower 和 Cuts.mass_bound 是面积的下界和上界。文件 Maggi/Density.lean。】【追问细节：翻到附录第 61、62 页。】</aside>
 </section>
